@@ -13,7 +13,7 @@
 | Bellas Dental | [bellasdental.bacuridigital.com](https://bellasdental.bacuridigital.com) | [bellas-dental](https://github.com/domgaga79/bellas-dental) | Importado parcialmente; público |
 | O Pão Caseiro | [opaocaseiro.bacuridigital.com](https://opaocaseiro.bacuridigital.com) | [o-pao-caseiro](https://github.com/domgaga79/o-pao-caseiro) | Importado parcialmente; privado temporariamente |
 | Pextour | [pextour.bacuridigital.com](https://pextour.bacuridigital.com) | [pextour](https://github.com/domgaga79/pextour) | Importado parcialmente; público |
-| Escondidinho Amargosa | [escondidinhoamargosa.bacuridigital.com](https://escondidinhoamargosa.bacuridigital.com) | [escondidinho-amargosa](https://github.com/domgaga79/escondidinho-amargosa) | Criado; publicação pendente |
+| Escondidinho Amargosa | [escondidinhoamargosa.bacuridigital.com](https://escondidinhoamargosa.bacuridigital.com) | [escondidinho-amargosa](https://github.com/domgaga79/escondidinho-amargosa) | Importado parcialmente; público |
 | Zagaia | [zagaia.bacuridigital.com](https://zagaia.bacuridigital.com) | [zagaia](https://github.com/domgaga79/zagaia) | Importado parcialmente; público |
 | Bacuri Sites | [sites.bacuridigital.com](https://sites.bacuridigital.com) | [bacuri-sites](https://github.com/domgaga79/bacuri-sites) | Importado parcialmente; público |
 | Odonto Vitta | [odontovitta.bacuridigital.com](https://odontovitta.bacuridigital.com) | [odonto-vitta](https://github.com/domgaga79/odonto-vitta) | Importado parcialmente; público |
