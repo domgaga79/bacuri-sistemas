@@ -7,17 +7,17 @@
 | Sabor da Casa | [sabordacasa.bacuridigital.com](https://sabordacasa.bacuridigital.com) | [sabor-da-casa](https://github.com/domgaga79/sabor-da-casa) | Importado parcialmente; privado temporariamente |
 | Efêmero | [efemero.bacuridigital.com](https://efemero.bacuridigital.com) | [efemero](https://github.com/domgaga79/efemero) | Importado parcialmente; privado temporariamente |
 | Brabo Açaí | [braboacai.bacuridigital.com](https://braboacai.bacuridigital.com) | [brabo-acai](https://github.com/domgaga79/brabo-acai) | Importado parcialmente; privado temporariamente |
-| Barbearia do Juju | [barbeariadojuju.bacuridigital.com](https://barbeariadojuju.bacuridigital.com) | [barbearia-do-juju](https://github.com/domgaga79/barbearia-do-juju) | Criado; publicação pendente |
+| Barbearia do Juju | [barbeariadojuju.bacuridigital.com](https://barbeariadojuju.bacuridigital.com) | [barbearia-do-juju](https://github.com/domgaga79/barbearia-do-juju) | Importado parcialmente; público |
 | Barbearia do Pinguim | [barbeariadopinguim.bacuridigital.com](https://barbeariadopinguim.bacuridigital.com) | [barbearia-do-pinguim](https://github.com/domgaga79/barbearia-do-pinguim) | Existente |
 | Infantil | [infantil.bacuridigital.com](https://infantil.bacuridigital.com) | [infantil](https://github.com/domgaga79/infantil) | Criado; publicação pendente |
 | Bellas Dental | [bellasdental.bacuridigital.com](https://bellasdental.bacuridigital.com) | [bellas-dental](https://github.com/domgaga79/bellas-dental) | Criado; publicação pendente |
 | O Pão Caseiro | [opaocaseiro.bacuridigital.com](https://opaocaseiro.bacuridigital.com) | [o-pao-caseiro](https://github.com/domgaga79/o-pao-caseiro) | Importado parcialmente; privado temporariamente |
-| Pextour | [pextour.bacuridigital.com](https://pextour.bacuridigital.com) | [pextour](https://github.com/domgaga79/pextour) | Criado; publicação pendente |
+| Pextour | [pextour.bacuridigital.com](https://pextour.bacuridigital.com) | [pextour](https://github.com/domgaga79/pextour) | Importado parcialmente; público |
 | Escondidinho Amargosa | [escondidinhoamargosa.bacuridigital.com](https://escondidinhoamargosa.bacuridigital.com) | [escondidinho-amargosa](https://github.com/domgaga79/escondidinho-amargosa) | Criado; publicação pendente |
-| Zagaia | [zagaia.bacuridigital.com](https://zagaia.bacuridigital.com) | [zagaia](https://github.com/domgaga79/zagaia) | Criado; publicação pendente |
-| Bacuri Sites | [sites.bacuridigital.com](https://sites.bacuridigital.com) | [bacuri-sites](https://github.com/domgaga79/bacuri-sites) | Criado; publicação pendente |
+| Zagaia | [zagaia.bacuridigital.com](https://zagaia.bacuridigital.com) | [zagaia](https://github.com/domgaga79/zagaia) | Importado parcialmente; público |
+| Bacuri Sites | [sites.bacuridigital.com](https://sites.bacuridigital.com) | [bacuri-sites](https://github.com/domgaga79/bacuri-sites) | Importado parcialmente; público |
 | Odonto Vitta | [odontovitta.bacuridigital.com](https://odontovitta.bacuridigital.com) | [odonto-vitta](https://github.com/domgaga79/odonto-vitta) | Criado; publicação pendente |
-| Seu Novo Endereço no Pontal | [seunovoendereconopontal.bacuridigital.com](https://seunovoendereconopontal.bacuridigital.com) | [seu-novo-endereco-no-pontal](https://github.com/domgaga79/seu-novo-endereco-no-pontal) | Criado; publicação pendente |
+| Seu Novo Endereço no Pontal | [seunovoendereconopontal.bacuridigital.com](https://seunovoendereconopontal.bacuridigital.com) | [seu-novo-endereco-no-pontal](https://github.com/domgaga79/seu-novo-endereco-no-pontal) | Importado parcialmente; público |
 | Açaí | [acai.bacuridigital.com](https://acai.bacuridigital.com) | [acai](https://github.com/domgaga79/acai) | Importado parcialmente; privado temporariamente |
 | Clara Trancista | [claratrancista.bacuridigital.com](https://claratrancista.bacuridigital.com) | [clara-trancista](https://github.com/domgaga79/clara-trancista) | Criado; publicação pendente |
 | Miss Florida | [missflorida.bacuridigital.com](https://missflorida.bacuridigital.com) | A definir | Preparado; criação pendente |
