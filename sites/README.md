@@ -5,7 +5,7 @@
 | Projeto | Domínio cadastrado | Repositório | Situação |
 |---|---|---|---|
 | Sabor da Casa | [sabordacasa.bacuridigital.com](https://sabordacasa.bacuridigital.com) | [sabor-da-casa](https://github.com/domgaga79/sabor-da-casa) | Em preparação; revisão da API |
-| Efêmero | [efemero.bacuridigital.com](https://efemero.bacuridigital.com) | [efemero](https://github.com/domgaga79/efemero) | Em preparação; erro de sintaxe |
+| Efêmero | [efemero.bacuridigital.com](https://efemero.bacuridigital.com) | [efemero](https://github.com/domgaga79/efemero) | Importado parcialmente; público (Nabrisa em revisão) |
 | Brabo Açaí | [braboacai.bacuridigital.com](https://braboacai.bacuridigital.com) | [brabo-acai](https://github.com/domgaga79/brabo-acai) | Importado parcialmente; público |
 | Barbearia do Juju | [barbeariadojuju.bacuridigital.com](https://barbeariadojuju.bacuridigital.com) | A definir | A revisar |
 | Barbearia do Pinguim | [barbeariadopinguim.bacuridigital.com](https://barbeariadopinguim.bacuridigital.com) | [barbearia-do-pinguim](https://github.com/domgaga79/barbearia-do-pinguim) | Existente |
