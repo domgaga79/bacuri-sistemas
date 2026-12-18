@@ -23,7 +23,7 @@
 | Coletaria | [coletaria.bacuridigital.com](https://coletaria.bacuridigital.com) | [coletaria](https://github.com/domgaga79/coletaria) | Importado |
 | PDV Offline | [pdv.bacuridigital.com](https://pdv.bacuridigital.com) | [pdv-offline](https://github.com/domgaga79/pdv-offline) | Página comercial importada; desktop pendente |
 | Rango | [rango.bacuridigital.com](https://rango.bacuridigital.com) | [rango](https://github.com/domgaga79/rango) | Importado |
-| Saldanha | [saldanha.bacuridigital.com](https://saldanha.bacuridigital.com) | [saldanha](https://github.com/domgaga79/saldanha) | A preparar |
+| Saldanha | [saldanha.bacuridigital.com](https://saldanha.bacuridigital.com) | [saldanha](https://github.com/domgaga79/saldanha) | Importado; dependências e patches pendentes |
 | Barra 163 | [barra163.bacuridigital.com](https://barra163.bacuridigital.com) | [barra163](https://github.com/domgaga79/barra163) | Importado; dois arquivos em revisão |
 | AgroSonar | [agrosonar.bacuridigital.com](https://agrosonar.bacuridigital.com) | [agrosonar](https://github.com/domgaga79/agrosonar) | Existente |
 | AgroRadar | [agroradar.bacuridigital.com](https://agroradar.bacuridigital.com) | A definir | A revisar |
