@@ -13,14 +13,14 @@
 | Rede Express | [rede.bacuridigital.com](https://rede.bacuridigital.com) | [rede-express](https://github.com/domgaga79/rede-express) | Existente |
 | Rede & Cia (legado) | [redeecia.bacuridigital.com](https://redeecia.bacuridigital.com) | A definir | A revisar |
 | Academia Express | [academia.bacuridigital.com](https://academia.bacuridigital.com) | [academia-express](https://github.com/domgaga79/academia-express) | Importado |
-| Salonaria | [salonaria.bacuridigital.com](https://salonaria.bacuridigital.com) | [salonaria](https://github.com/domgaga79/salonaria) | Preparação |
-| Lava Jato Express | [lavajato.bacuridigital.com](https://lavajato.bacuridigital.com) | [lavajato-express](https://github.com/domgaga79/lavajato-express) | Preparação |
+| Salonaria | [salonaria.bacuridigital.com](https://salonaria.bacuridigital.com) | [salonaria](https://github.com/domgaga79/salonaria) | Importado |
+| Lava Jato Express | [lavajato.bacuridigital.com](https://lavajato.bacuridigital.com) | [lavajato-express](https://github.com/domgaga79/lavajato-express) | Importado |
 | Distribuidora | [distribuidora.bacuridigital.com](https://distribuidora.bacuridigital.com) | [distribuidora](https://github.com/domgaga79/distribuidora) | Preparação |
-| Veterinária Express | [veterinaria.bacuridigital.com](https://veterinaria.bacuridigital.com) | [veterinaria-express](https://github.com/domgaga79/veterinaria-express) | Preparação |
-| Celularia | [celularia.bacuridigital.com](https://celularia.bacuridigital.com) | [celularia](https://github.com/domgaga79/celularia) | Preparação |
-| Dry Cleaning | [drycleaning.bacuridigital.com](https://drycleaning.bacuridigital.com) | [dry-cleaning](https://github.com/domgaga79/dry-cleaning) | Preparação |
+| Veterinária Express | [veterinaria.bacuridigital.com](https://veterinaria.bacuridigital.com) | [veterinaria-express](https://github.com/domgaga79/veterinaria-express) | Importado |
+| Celularia | [celularia.bacuridigital.com](https://celularia.bacuridigital.com) | [celularia](https://github.com/domgaga79/celularia) | Importado |
+| Dry Cleaning | [drycleaning.bacuridigital.com](https://drycleaning.bacuridigital.com) | [dry-cleaning](https://github.com/domgaga79/dry-cleaning) | Importado |
 | Turismo Express | [turismo.bacuridigital.com](https://turismo.bacuridigital.com) | [turismo-express](https://github.com/domgaga79/turismo-express) | Preparação |
-| Coletaria | [coletaria.bacuridigital.com](https://coletaria.bacuridigital.com) | [coletaria](https://github.com/domgaga79/coletaria) | Preparação |
+| Coletaria | [coletaria.bacuridigital.com](https://coletaria.bacuridigital.com) | [coletaria](https://github.com/domgaga79/coletaria) | Importado |
 | PDV Offline | [pdv.bacuridigital.com](https://pdv.bacuridigital.com) | [pdv-offline](https://github.com/domgaga79/pdv-offline) | Preparação |
 | Rango | [rango.bacuridigital.com](https://rango.bacuridigital.com) | [rango](https://github.com/domgaga79/rango) | A preparar |
 | Saldanha | [saldanha.bacuridigital.com](https://saldanha.bacuridigital.com) | [saldanha](https://github.com/domgaga79/saldanha) | A preparar |
