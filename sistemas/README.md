@@ -21,7 +21,7 @@
 | Dry Cleaning | [drycleaning.bacuridigital.com](https://drycleaning.bacuridigital.com) | [dry-cleaning](https://github.com/domgaga79/dry-cleaning) | Importado |
 | Turismo Express | [turismo.bacuridigital.com](https://turismo.bacuridigital.com) | [turismo-express](https://github.com/domgaga79/turismo-express) | Importado |
 | Coletaria | [coletaria.bacuridigital.com](https://coletaria.bacuridigital.com) | [coletaria](https://github.com/domgaga79/coletaria) | Importado |
-| PDV Offline | [pdv.bacuridigital.com](https://pdv.bacuridigital.com) | [pdv-offline](https://github.com/domgaga79/pdv-offline) | Preparação |
+| PDV Offline | [pdv.bacuridigital.com](https://pdv.bacuridigital.com) | [pdv-offline](https://github.com/domgaga79/pdv-offline) | Página comercial importada; desktop pendente |
 | Rango | [rango.bacuridigital.com](https://rango.bacuridigital.com) | [rango](https://github.com/domgaga79/rango) | A preparar |
 | Saldanha | [saldanha.bacuridigital.com](https://saldanha.bacuridigital.com) | [saldanha](https://github.com/domgaga79/saldanha) | A preparar |
 | Barra 163 | [barra163.bacuridigital.com](https://barra163.bacuridigital.com) | [barra163](https://github.com/domgaga79/barra163) | A preparar |
