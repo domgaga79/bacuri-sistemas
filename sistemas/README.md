@@ -15,11 +15,11 @@
 | Academia Express | [academia.bacuridigital.com](https://academia.bacuridigital.com) | [academia-express](https://github.com/domgaga79/academia-express) | Importado |
 | Salonaria | [salonaria.bacuridigital.com](https://salonaria.bacuridigital.com) | [salonaria](https://github.com/domgaga79/salonaria) | Importado |
 | Lava Jato Express | [lavajato.bacuridigital.com](https://lavajato.bacuridigital.com) | [lavajato-express](https://github.com/domgaga79/lavajato-express) | Importado |
-| Distribuidora | [distribuidora.bacuridigital.com](https://distribuidora.bacuridigital.com) | [distribuidora](https://github.com/domgaga79/distribuidora) | Preparação |
+| Distribuidora | [distribuidora.bacuridigital.com](https://distribuidora.bacuridigital.com) | [distribuidora](https://github.com/domgaga79/distribuidora) | Importado |
 | Veterinária Express | [veterinaria.bacuridigital.com](https://veterinaria.bacuridigital.com) | [veterinaria-express](https://github.com/domgaga79/veterinaria-express) | Importado |
 | Celularia | [celularia.bacuridigital.com](https://celularia.bacuridigital.com) | [celularia](https://github.com/domgaga79/celularia) | Importado |
 | Dry Cleaning | [drycleaning.bacuridigital.com](https://drycleaning.bacuridigital.com) | [dry-cleaning](https://github.com/domgaga79/dry-cleaning) | Importado |
-| Turismo Express | [turismo.bacuridigital.com](https://turismo.bacuridigital.com) | [turismo-express](https://github.com/domgaga79/turismo-express) | Preparação |
+| Turismo Express | [turismo.bacuridigital.com](https://turismo.bacuridigital.com) | [turismo-express](https://github.com/domgaga79/turismo-express) | Importado |
 | Coletaria | [coletaria.bacuridigital.com](https://coletaria.bacuridigital.com) | [coletaria](https://github.com/domgaga79/coletaria) | Importado |
 | PDV Offline | [pdv.bacuridigital.com](https://pdv.bacuridigital.com) | [pdv-offline](https://github.com/domgaga79/pdv-offline) | Preparação |
 | Rango | [rango.bacuridigital.com](https://rango.bacuridigital.com) | [rango](https://github.com/domgaga79/rango) | A preparar |
