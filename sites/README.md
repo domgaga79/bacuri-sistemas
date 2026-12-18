@@ -9,7 +9,7 @@
 | Brabo Açaí | [braboacai.bacuridigital.com](https://braboacai.bacuridigital.com) | [brabo-acai](https://github.com/domgaga79/brabo-acai) | Importado parcialmente; privado temporariamente |
 | Barbearia do Juju | [barbeariadojuju.bacuridigital.com](https://barbeariadojuju.bacuridigital.com) | [barbearia-do-juju](https://github.com/domgaga79/barbearia-do-juju) | Importado parcialmente; público |
 | Barbearia do Pinguim | [barbeariadopinguim.bacuridigital.com](https://barbeariadopinguim.bacuridigital.com) | [barbearia-do-pinguim](https://github.com/domgaga79/barbearia-do-pinguim) | Existente |
-| Infantil | [infantil.bacuridigital.com](https://infantil.bacuridigital.com) | [infantil](https://github.com/domgaga79/infantil) | Criado; publicação pendente |
+| Infantil | [infantil.bacuridigital.com](https://infantil.bacuridigital.com) | [infantil](https://github.com/domgaga79/infantil) | Tema personalizado importado; público |
 | Bellas Dental | [bellasdental.bacuridigital.com](https://bellasdental.bacuridigital.com) | [bellas-dental](https://github.com/domgaga79/bellas-dental) | Importado parcialmente; público |
 | O Pão Caseiro | [opaocaseiro.bacuridigital.com](https://opaocaseiro.bacuridigital.com) | [o-pao-caseiro](https://github.com/domgaga79/o-pao-caseiro) | Importado parcialmente; privado temporariamente |
 | Pextour | [pextour.bacuridigital.com](https://pextour.bacuridigital.com) | [pextour](https://github.com/domgaga79/pextour) | Importado parcialmente; público |
