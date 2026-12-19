@@ -1,0 +1,92 @@
+# Qualidade e validação dos repositórios
+
+[Voltar ao catálogo](../README.md) · [Engenharia de software](README.md)
+
+## Diagnóstico de 18/12/2026
+
+Foram consultados 46 repositórios públicos da conta domgaga79, excluindo três repositórios de estudos tutoriais e seis repositórios temporariamente privados. A presença de arquivos de workflow não prova que os testes cobrem todas as funcionalidades ou estão passando no commit atual.
+
+- 46 READMEs encontrados.
+- 8 repositórios com workflows versionados, incluindo a automação do perfil.
+- 38 sem workflows localizados no diretório padrão.
+- 10 arquivos de workflow no conjunto consultado.
+
+### Evidências de execuções
+
+| Projeto / automação | Última execução histórica localizada antes das correções | Evidência |
+|---|---|---|
+| Order Management API — testes | Sucesso (18/12) | [Run](https://github.com/domgaga79/order-management-api/actions/runs/33450043540) |
+| FlowDesk — CI | Sucesso (10/09) | [Run](https://github.com/domgaga79/flowdesk/actions/runs/34429544803) |
+| Order Management .NET — CI | Sucesso (21/09) | [Run](https://github.com/domgaga79/order-management-dotnet-angular/actions/runs/35611955655) |
+| ChildCareTimeline — testes | Sucesso (23/11) | [Run](https://github.com/domgaga79/ChildCareTimeline/actions/runs/45255064417) |
+| DevFlow — CI | Sucesso (16/09) | [Run](https://github.com/domgaga79/devflow-n8n/actions/runs/35146255374) |
+| DevFlow — segurança | Sucesso (16/11) | [Run](https://github.com/domgaga79/devflow-n8n/actions/runs/43897110852) |
+| DevFlow — CD | Falha (16/09); publicação de imagens a investigar | [Run](https://github.com/domgaga79/devflow-n8n/actions/runs/35146494095) |
+| ASC — validação e pacote | Falha (04/12); lock truncado restaurado e diretórios Laravel adicionados em 18/12 | [Actions](https://github.com/domgaga79/asc-gestao-imobiliaria/actions) |
+| SAC — validação e pacote | Falha (04/12); diretórios Laravel adicionados em 18/12 | [Actions](https://github.com/domgaga79/sac-gestao-imobiliaria/actions) |
+| Perfil — geração de dados | Sucesso (18/12); não é teste da aplicação | [Run](https://github.com/domgaga79/domgaga79/actions/runs/50350399367) |
+
+## Inventário de documentação e automação
+
+| Repositório | README | Workflows localizados |
+|---|---|---|
+| [academia-express](https://github.com/domgaga79/academia-express) | Sim | Não localizado |
+| [agenda-app](https://github.com/domgaga79/agenda-app) | Sim | Não localizado |
+| [agrosonar](https://github.com/domgaga79/agrosonar) | Sim | Não localizado |
+| [asc-gestao-imobiliaria](https://github.com/domgaga79/asc-gestao-imobiliaria) | Sim | [ci.yml](https://github.com/domgaga79/asc-gestao-imobiliaria/blob/main/.github/workflows/ci.yml) |
+| [bacuri-labs](https://github.com/domgaga79/bacuri-labs) | Sim | Não localizado |
+| [bacuri-sistemas](https://github.com/domgaga79/bacuri-sistemas) | Sim | Não localizado |
+| [bacuri-sites](https://github.com/domgaga79/bacuri-sites) | Sim | Não localizado |
+| [bacuridigital-site](https://github.com/domgaga79/bacuridigital-site) | Sim | Não localizado |
+| [barbearia-do-juju](https://github.com/domgaga79/barbearia-do-juju) | Sim | Não localizado |
+| [barbearia-do-pinguim](https://github.com/domgaga79/barbearia-do-pinguim) | Sim | Não localizado |
+| [barra163](https://github.com/domgaga79/barra163) | Sim | Não localizado |
+| [bellas-dental](https://github.com/domgaga79/bellas-dental) | Sim | Não localizado |
+| [bolsogame](https://github.com/domgaga79/bolsogame) | Sim | Não localizado |
+| [celularia](https://github.com/domgaga79/celularia) | Sim | Não localizado |
+| [chaves-fight](https://github.com/domgaga79/chaves-fight) | Sim | Não localizado |
+| [ChildCareTimeline](https://github.com/domgaga79/ChildCareTimeline) | Sim | [testes.yml](https://github.com/domgaga79/ChildCareTimeline/blob/main/.github/workflows/testes.yml) |
+| [clara-trancista](https://github.com/domgaga79/clara-trancista) | Sim | Não localizado |
+| [coletaria](https://github.com/domgaga79/coletaria) | Sim | Não localizado |
+| [comandaria](https://github.com/domgaga79/comandaria) | Sim | Não localizado |
+| [condominaria](https://github.com/domgaga79/condominaria) | Sim | Não localizado |
+| [devflow-n8n](https://github.com/domgaga79/devflow-n8n) | Sim | [cd.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/cd.yml), [ci.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/ci.yml), [security.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/security.yml) |
+| [distribuidora](https://github.com/domgaga79/distribuidora) | Sim | Não localizado |
+| [domgaga79](https://github.com/domgaga79/domgaga79) | Sim | [cobrinha.yml](https://github.com/domgaga79/domgaga79/blob/main/.github/workflows/cobrinha.yml) |
+| [dry-cleaning](https://github.com/domgaga79/dry-cleaning) | Sim | Não localizado |
+| [escondidinho-amargosa](https://github.com/domgaga79/escondidinho-amargosa) | Sim | Não localizado |
+| [flowdesk](https://github.com/domgaga79/flowdesk) | Sim | [ci.yml](https://github.com/domgaga79/flowdesk/blob/main/.github/workflows/ci.yml) |
+| [infantil](https://github.com/domgaga79/infantil) | Sim | Não localizado |
+| [lavajato-express](https://github.com/domgaga79/lavajato-express) | Sim | Não localizado |
+| [mecanica](https://github.com/domgaga79/mecanica) | Sim | Não localizado |
+| [missflorida](https://github.com/domgaga79/missflorida) | Sim | Não localizado |
+| [nestJS-backend](https://github.com/domgaga79/nestJS-backend) | Sim | Não localizado |
+| [odonto-vitta](https://github.com/domgaga79/odonto-vitta) | Sim | Não localizado |
+| [order-management-api](https://github.com/domgaga79/order-management-api) | Sim | [tests.yml](https://github.com/domgaga79/order-management-api/blob/main/.github/workflows/tests.yml) |
+| [order-management-dotnet-angular](https://github.com/domgaga79/order-management-dotnet-angular) | Sim | [ci.yml](https://github.com/domgaga79/order-management-dotnet-angular/blob/main/.github/workflows/ci.yml) |
+| [pdv-offline](https://github.com/domgaga79/pdv-offline) | Sim | Não localizado |
+| [pextour](https://github.com/domgaga79/pextour) | Sim | Não localizado |
+| [python-raspagem-de-dados](https://github.com/domgaga79/python-raspagem-de-dados) | Sim | Não localizado |
+| [rango](https://github.com/domgaga79/rango) | Sim | Não localizado |
+| [rede-express](https://github.com/domgaga79/rede-express) | Sim | Não localizado |
+| [redeecia-legado](https://github.com/domgaga79/redeecia-legado) | Sim | Não localizado |
+| [sac-gestao-imobiliaria](https://github.com/domgaga79/sac-gestao-imobiliaria) | Sim | [ci.yml](https://github.com/domgaga79/sac-gestao-imobiliaria/blob/main/.github/workflows/ci.yml) |
+| [salonaria](https://github.com/domgaga79/salonaria) | Sim | Não localizado |
+| [seu-novo-endereco-no-pontal](https://github.com/domgaga79/seu-novo-endereco-no-pontal) | Sim | Não localizado |
+| [turismo-express](https://github.com/domgaga79/turismo-express) | Sim | Não localizado |
+| [veterinaria-express](https://github.com/domgaga79/veterinaria-express) | Sim | Não localizado |
+| [zagaia](https://github.com/domgaga79/zagaia) | Sim | Não localizado |
+
+## Critérios para validar uma importação
+
+- [ ] Clonar uma cópia limpa da revisão a validar, fora da produção.
+- [ ] Verificar requisitos do runtime, dependências e arquivos obrigatórios.
+- [ ] Revisar credenciais, arquivos de configuração, dados pessoais e logs sem publicar valores reais.
+- [ ] Configurar banco isolado, somente com estrutura e dados fictícios.
+- [ ] Executar verificações de sintaxe, build e testes existentes; registrar commit e resultados.
+- [ ] Testar autenticação, permissões, operações principais e erros esperados.
+- [ ] Documentar etapas de instalação, componentes ausentes e limitações.
+- [ ] Revisar a licença e os ativos autorizados para publicação.
+- [ ] Só depois considerar o sistema homologado; deploy em produção é uma etapa separada.
+
+As importações parciais, páginas comerciais, temas e builds históricos não devem ser tratados como aplicações completas. Nenhuma validação de instalação em produção foi realizada neste diagnóstico.
