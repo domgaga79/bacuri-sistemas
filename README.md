@@ -17,7 +17,11 @@ O código de cada projeto é mantido em seu próprio repositório; este catálog
 
 **Site institucional:** [bacuridigital.com](https://bacuridigital.com) · [Código-fonte](https://github.com/domgaga79/bacuridigital-site) (importação parcial).
 
-**Balanço em 18/12/2026:** 53 repositórios na conta principal, todos com conteúdo; 47 públicos e 6 temporariamente privados para revisão de segurança. Esse total inclui projetos anteriores e o próprio catálogo.
+**Balanço em 18/12/2026:** 54 repositórios na conta principal, todos com conteúdo; 48 públicos e 6 temporariamente privados para revisão de segurança. Esse total inclui projetos anteriores e o próprio catálogo.
+
+## Projetos experimentais
+
+[Bacuri Labs](https://github.com/domgaga79/bacuri-labs) — seis utilitários e projetos históricos em pastas próprias, incluindo três builds web, Foguete, Gera PDF e AgroRadar.
 
 ## Situação dos repositórios
 
