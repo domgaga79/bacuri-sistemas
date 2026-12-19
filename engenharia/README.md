@@ -32,3 +32,7 @@ Capturas já presentes nos repositórios, com interfaces demonstrativas de engen
 - [Perfil profissional](https://github.com/domgaga79): seleção dos principais projetos e galeria demonstrativa.
 
 Consulte os READMEs individuais para requisitos, limitações, testes e forma de execução.
+
+## Qualidade de software
+
+[Inventário de documentação, GitHub Actions e roteiro de validação](QUALIDADE.md) — diagnóstico de automações e critérios de homologação das importações.
