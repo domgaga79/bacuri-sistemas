@@ -62,6 +62,25 @@ Resultado observado: os nove workflows de lint passaram nas primeiras execuçõe
 
 Com essa expansão, 17 dos 46 repositórios analisados possuem workflows (19 arquivos no total). As contagens iniciais acima são o retrato anterior às correções. Lint verifica sintaxe, não homologação funcional.
 
+
+### Segunda expansão do CI
+
+- SAC: [execução](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50426591947) confirmou o fluxo HTTP e isolamento multi-tenant, mas encontrou HTTP 429 ao iniciar a suíte Legaliza. [Ajuste dos testes](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/a34471a94386ab7a4a6ab52c7f47d476cd577d90) respeita a janela de login e usa o fluxo de convite para o operador Legaliza, sem desativar o limite de tentativas. [Nova execução](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50426965899) ainda em andamento na consulta.
+- Seis novos workflows de lint PHP 8.4 foram adicionados com badges e sem deploy. Resultados iniciais:
+
+| Projeto | Execução |
+|---|---|
+| rango | [Aprovado](https://github.com/domgaga79/rango/actions/runs/50427014615) |
+| barra163 | [Aprovado](https://github.com/domgaga79/barra163/actions/runs/50427018046) |
+| mecanica | [Aprovado](https://github.com/domgaga79/mecanica/actions/runs/50427019672) |
+| comandaria | [Aprovado](https://github.com/domgaga79/comandaria/actions/runs/50427024993) |
+| escondidinho-amargosa | [Aprovado](https://github.com/domgaga79/escondidinho-amargosa/actions/runs/50427030510) |
+| bacuridigital-site | [Aprovado](https://github.com/domgaga79/bacuridigital-site/actions/runs/50427028704) |
+
+- Rede Express: novo [workflow de qualidade](https://github.com/domgaga79/rede-express/actions/workflows/quality.yml) com lint e cinco testes isolados (cálculo, segurança de sessão/login, validação histórica, listagens e qualidade cadastral). Execução ainda não confirmada. Não utiliza banco nem credenciais de produção.
+
+Com a segunda expansão, **24 de 46 repositórios** possuem workflows versionados (26 arquivos no total). As contagens anteriores são históricas, e não indicam homologação funcional completa.
+
 ## Inventário de documentação e automação
 
 | Repositório | README | Workflows localizados |
@@ -73,10 +92,10 @@ Com essa expansão, 17 dos 46 repositórios analisados possuem workflows (19 arq
 | [bacuri-labs](https://github.com/domgaga79/bacuri-labs) | Sim | Não localizado |
 | [bacuri-sistemas](https://github.com/domgaga79/bacuri-sistemas) | Sim | Não localizado |
 | [bacuri-sites](https://github.com/domgaga79/bacuri-sites) | Sim | Não localizado |
-| [bacuridigital-site](https://github.com/domgaga79/bacuridigital-site) | Sim | Não localizado |
+| [bacuridigital-site](https://github.com/domgaga79/bacuridigital-site) | Sim | [php-lint.yml](https://github.com/domgaga79/bacuridigital-site/blob/main/.github/workflows/php-lint.yml) |
 | [barbearia-do-juju](https://github.com/domgaga79/barbearia-do-juju) | Sim | Não localizado |
 | [barbearia-do-pinguim](https://github.com/domgaga79/barbearia-do-pinguim) | Sim | Não localizado |
-| [barra163](https://github.com/domgaga79/barra163) | Sim | Não localizado |
+| [barra163](https://github.com/domgaga79/barra163) | Sim | [php-lint.yml](https://github.com/domgaga79/barra163/blob/main/.github/workflows/php-lint.yml) |
 | [bellas-dental](https://github.com/domgaga79/bellas-dental) | Sim | Não localizado |
 | [bolsogame](https://github.com/domgaga79/bolsogame) | Sim | Não localizado |
 | [celularia](https://github.com/domgaga79/celularia) | Sim | [php-lint.yml](https://github.com/domgaga79/celularia/blob/main/.github/workflows/php-lint.yml) |
@@ -84,17 +103,17 @@ Com essa expansão, 17 dos 46 repositórios analisados possuem workflows (19 arq
 | [ChildCareTimeline](https://github.com/domgaga79/ChildCareTimeline) | Sim | [testes.yml](https://github.com/domgaga79/ChildCareTimeline/blob/main/.github/workflows/testes.yml) |
 | [clara-trancista](https://github.com/domgaga79/clara-trancista) | Sim | Não localizado |
 | [coletaria](https://github.com/domgaga79/coletaria) | Sim | [php-lint.yml](https://github.com/domgaga79/coletaria/blob/main/.github/workflows/php-lint.yml) |
-| [comandaria](https://github.com/domgaga79/comandaria) | Sim | Não localizado |
+| [comandaria](https://github.com/domgaga79/comandaria) | Sim | [php-lint.yml](https://github.com/domgaga79/comandaria/blob/main/.github/workflows/php-lint.yml) |
 | [condominaria](https://github.com/domgaga79/condominaria) | Sim | Não localizado |
 | [devflow-n8n](https://github.com/domgaga79/devflow-n8n) | Sim | [cd.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/cd.yml), [ci.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/ci.yml), [security.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/security.yml) |
 | [distribuidora](https://github.com/domgaga79/distribuidora) | Sim | [php-lint.yml](https://github.com/domgaga79/distribuidora/blob/main/.github/workflows/php-lint.yml) |
 | [domgaga79](https://github.com/domgaga79/domgaga79) | Sim | [cobrinha.yml](https://github.com/domgaga79/domgaga79/blob/main/.github/workflows/cobrinha.yml) |
 | [dry-cleaning](https://github.com/domgaga79/dry-cleaning) | Sim | [php-lint.yml](https://github.com/domgaga79/dry-cleaning/blob/main/.github/workflows/php-lint.yml) |
-| [escondidinho-amargosa](https://github.com/domgaga79/escondidinho-amargosa) | Sim | Não localizado |
+| [escondidinho-amargosa](https://github.com/domgaga79/escondidinho-amargosa) | Sim | [php-lint.yml](https://github.com/domgaga79/escondidinho-amargosa/blob/main/.github/workflows/php-lint.yml) |
 | [flowdesk](https://github.com/domgaga79/flowdesk) | Sim | [ci.yml](https://github.com/domgaga79/flowdesk/blob/main/.github/workflows/ci.yml) |
 | [infantil](https://github.com/domgaga79/infantil) | Sim | Não localizado |
 | [lavajato-express](https://github.com/domgaga79/lavajato-express) | Sim | [php-lint.yml](https://github.com/domgaga79/lavajato-express/blob/main/.github/workflows/php-lint.yml) |
-| [mecanica](https://github.com/domgaga79/mecanica) | Sim | Não localizado |
+| [mecanica](https://github.com/domgaga79/mecanica) | Sim | [php-lint.yml](https://github.com/domgaga79/mecanica/blob/main/.github/workflows/php-lint.yml) |
 | [missflorida](https://github.com/domgaga79/missflorida) | Sim | Não localizado |
 | [nestJS-backend](https://github.com/domgaga79/nestJS-backend) | Sim | Não localizado |
 | [odonto-vitta](https://github.com/domgaga79/odonto-vitta) | Sim | Não localizado |
@@ -103,8 +122,8 @@ Com essa expansão, 17 dos 46 repositórios analisados possuem workflows (19 arq
 | [pdv-offline](https://github.com/domgaga79/pdv-offline) | Sim | Não localizado |
 | [pextour](https://github.com/domgaga79/pextour) | Sim | Não localizado |
 | [python-raspagem-de-dados](https://github.com/domgaga79/python-raspagem-de-dados) | Sim | Não localizado |
-| [rango](https://github.com/domgaga79/rango) | Sim | Não localizado |
-| [rede-express](https://github.com/domgaga79/rede-express) | Sim | Não localizado |
+| [rango](https://github.com/domgaga79/rango) | Sim | [php-lint.yml](https://github.com/domgaga79/rango/blob/main/.github/workflows/php-lint.yml) |
+| [rede-express](https://github.com/domgaga79/rede-express) | Sim | [quality.yml](https://github.com/domgaga79/rede-express/blob/main/.github/workflows/quality.yml) |
 | [redeecia-legado](https://github.com/domgaga79/redeecia-legado) | Sim | Não localizado |
 | [sac-gestao-imobiliaria](https://github.com/domgaga79/sac-gestao-imobiliaria) | Sim | [ci.yml](https://github.com/domgaga79/sac-gestao-imobiliaria/blob/main/.github/workflows/ci.yml) |
 | [salonaria](https://github.com/domgaga79/salonaria) | Sim | [php-lint.yml](https://github.com/domgaga79/salonaria/blob/main/.github/workflows/php-lint.yml) |
