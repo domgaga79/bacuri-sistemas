@@ -47,6 +47,30 @@ Exemplos de interfaces com dados demonstrativos. As imagens remetem aos respecti
 |---|---|
 | [![Atendimento da Comandaria](https://raw.githubusercontent.com/domgaga79/comandaria/main/docs/telas/atendimento-com-logo.png)](https://github.com/domgaga79/comandaria) | [![Frente de caixa do PDV Offline](https://raw.githubusercontent.com/domgaga79/pdv-offline/main/assets/img/frente-de-caixa.png)](https://github.com/domgaga79/pdv-offline) |
 
+| **Academia Express — relatórios** | **Salonaria — agenda** |
+|---|---|
+| [![Academia Express — relatórios](https://raw.githubusercontent.com/domgaga79/academia-express/main/docs/screenshots/relatorios.jpg)](https://github.com/domgaga79/academia-express#telas-do-sistema) | [![Salonaria — agenda](https://raw.githubusercontent.com/domgaga79/salonaria/main/docs/screenshots/agenda.jpg)](https://github.com/domgaga79/salonaria#telas-do-sistema) |
+
+| **Lavajato Express — painel de lavagem** | **Dry Cleaning — produção** |
+|---|---|
+| [![Lavajato Express — painel de lavagem](https://raw.githubusercontent.com/domgaga79/lavajato-express/main/docs/screenshots/painel_lavagem.jpg)](https://github.com/domgaga79/lavajato-express#telas-do-sistema) | [![Dry Cleaning — produção](https://raw.githubusercontent.com/domgaga79/dry-cleaning/main/docs/screenshots/producao.jpg)](https://github.com/domgaga79/dry-cleaning#telas-do-sistema) |
+
+| **Distribuidora — pedidos** | **Veterinária — prontuário** |
+|---|---|
+| [![Distribuidora — pedidos](https://raw.githubusercontent.com/domgaga79/distribuidora/main/docs/screenshots/pedidos.jpg)](https://github.com/domgaga79/distribuidora#telas-do-sistema) | [![Veterinária — prontuário](https://raw.githubusercontent.com/domgaga79/veterinaria-express/main/docs/screenshots/atendimentos.jpg)](https://github.com/domgaga79/veterinaria-express#telas-do-sistema) |
+
+| **Celularia — ordens de serviço** | **Turismo — reservas** |
+|---|---|
+| [![Celularia — ordens de serviço](https://raw.githubusercontent.com/domgaga79/celularia/main/docs/screenshots/ordens_servico.jpg)](https://github.com/domgaga79/celularia#telas-do-sistema) | [![Turismo — reservas](https://raw.githubusercontent.com/domgaga79/turismo-express/main/docs/screenshots/reservas.jpg)](https://github.com/domgaga79/turismo-express#telas-do-sistema) |
+
+**Coletaria — coletas e pesagens**
+
+[![Coletas e pesagens](https://raw.githubusercontent.com/domgaga79/coletaria/main/docs/screenshots/coletas.jpg)](https://github.com/domgaga79/coletaria#telas-do-sistema)
+
+**Hostel Barra 163 — homologação histórica:** [galeria de painel, reservas, limpeza e financeiro](https://github.com/domgaga79/barra163#telas-do-sistema).
+
+[Inventário das 55 capturas dos nove sistemas](../engenharia/QUALIDADE.md#galerias-de-homologação-e-acesso-de-demonstração).
+
 ## Manuais de instalação e validação de banco
 
 Importações parciais com guias de instalação em ambiente novo e isolado. A verificação MariaDB cria somente a estrutura de tabelas e confirma ausência de usuários iniciais; não testa os fluxos de negócio nem realiza deploy.
