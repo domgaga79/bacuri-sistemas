@@ -241,16 +241,16 @@ As importações parciais, páginas comerciais, temas e builds históricos não 
 
 ## Galerias de homologação e acesso de demonstração
 
-37 capturas reais publicadas em nove sistemas, com banco de dados descartável, usuários e registros fictícios. O layout do Academia Express foi recuperado com CSS, JavaScript e ícone originais. O modo de exemplo (`BACURI_DEMO=1`) preenche e mostra as credenciais demonstrativas quando a conta correspondente existe no banco isolado; não cria contas nem altera senhas automaticamente. As proteções de autenticação permanecem ativas. As capturas são reproduzíveis via Run workflow.
+55 capturas reais publicadas em nove sistemas, com banco de dados descartável, usuários e registros fictícios. O layout do Academia Express foi recuperado com CSS, JavaScript e ícone originais. O modo de exemplo (`BACURI_DEMO=1`) preenche e mostra as credenciais demonstrativas quando a conta correspondente existe no banco isolado; não cria contas nem altera senhas automaticamente. As proteções de autenticação permanecem ativas. As capturas são reproduzíveis via Run workflow. As galerias incluem 18 telas operacionais adicionais: ordens de serviço, relatórios, agendamentos, prontuários, pedidos, entregas, produção, reservas, pagamentos e coletas. A execução de captura de cada sistema foi concluída com sucesso.
 
 | Sistema | Telas | Galeria | Execução validada |
 |---|---:|---|---|
-| academia-express | 5 | [README](https://github.com/domgaga79/academia-express#telas-do-sistema) | [Execução](https://github.com/domgaga79/academia-express/actions/runs/50483489070) |
-| salonaria | 4 | [README](https://github.com/domgaga79/salonaria#telas-do-sistema) | [Execução](https://github.com/domgaga79/salonaria/actions/runs/50483243431) |
-| lavajato-express | 4 | [README](https://github.com/domgaga79/lavajato-express#telas-do-sistema) | [Execução](https://github.com/domgaga79/lavajato-express/actions/runs/50483237452) |
-| distribuidora | 4 | [README](https://github.com/domgaga79/distribuidora#telas-do-sistema) | [Execução](https://github.com/domgaga79/distribuidora/actions/runs/50483243915) |
-| veterinaria-express | 4 | [README](https://github.com/domgaga79/veterinaria-express#telas-do-sistema) | [Execução](https://github.com/domgaga79/veterinaria-express/actions/runs/50483250807) |
-| celularia | 4 | [README](https://github.com/domgaga79/celularia#telas-do-sistema) | [Execução](https://github.com/domgaga79/celularia/actions/runs/50483241163) |
-| dry-cleaning | 4 | [README](https://github.com/domgaga79/dry-cleaning#telas-do-sistema) | [Execução](https://github.com/domgaga79/dry-cleaning/actions/runs/50483248379) |
-| turismo-express | 4 | [README](https://github.com/domgaga79/turismo-express#telas-do-sistema) | [Execução](https://github.com/domgaga79/turismo-express/actions/runs/50483487395) |
-| coletaria | 4 | [README](https://github.com/domgaga79/coletaria#telas-do-sistema) | [Execução](https://github.com/domgaga79/coletaria/actions/runs/50483246545) |
+| academia-express | 7 | [README](https://github.com/domgaga79/academia-express#telas-do-sistema) | [Execução](https://github.com/domgaga79/academia-express/actions/runs/50483930768) |
+| salonaria | 6 | [README](https://github.com/domgaga79/salonaria#telas-do-sistema) | [Execução](https://github.com/domgaga79/salonaria/actions/runs/50483927648) |
+| lavajato-express | 6 | [README](https://github.com/domgaga79/lavajato-express#telas-do-sistema) | [Execução](https://github.com/domgaga79/lavajato-express/actions/runs/50483937114) |
+| distribuidora | 6 | [README](https://github.com/domgaga79/distribuidora#telas-do-sistema) | [Execução](https://github.com/domgaga79/distribuidora/actions/runs/50484017177) |
+| veterinaria-express | 6 | [README](https://github.com/domgaga79/veterinaria-express#telas-do-sistema) | [Execução](https://github.com/domgaga79/veterinaria-express/actions/runs/50483929046) |
+| celularia | 6 | [README](https://github.com/domgaga79/celularia#telas-do-sistema) | [Execução](https://github.com/domgaga79/celularia/actions/runs/50483924268) |
+| dry-cleaning | 6 | [README](https://github.com/domgaga79/dry-cleaning#telas-do-sistema) | [Execução](https://github.com/domgaga79/dry-cleaning/actions/runs/50483934382) |
+| turismo-express | 6 | [README](https://github.com/domgaga79/turismo-express#telas-do-sistema) | [Execução](https://github.com/domgaga79/turismo-express/actions/runs/50483935325) |
+| coletaria | 6 | [README](https://github.com/domgaga79/coletaria#telas-do-sistema) | [Execução](https://github.com/domgaga79/coletaria/actions/runs/50483933828) |
