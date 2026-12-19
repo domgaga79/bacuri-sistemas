@@ -289,3 +289,7 @@ Foram externalizadas configurações principais de banco, conexões adicionais e
 | o-pao-caseiro | [Aprovado](https://github.com/domgaga79/o-pao-caseiro/actions/runs/50520490235) | [Aprovado](https://github.com/domgaga79/o-pao-caseiro/actions/runs/50520490232) |
 
 Os links privados exigem autorização. Aprovação do scanner não comprova ausência de credenciais antigas: ainda são necessárias revisão manual do histórico, rotação de credenciais reais, verificação de dados pessoais e direitos de publicação, além de testes funcionais das conexões externas. Nenhum deploy ou alteração de visibilidade foi realizado.
+
+### Inventário complementar dos privados
+
+Foram enumerados 55 commits nas branches padrão consultadas e 53 definições CREATE TABLE nos seis schemas atuais (Saldanha 20, Sabor da Casa 4, Efêmero 4, Brabo Açaí 4, Açaí 4, O Pão Caseiro 17). Não foram encontradas instruções INSERT INTO, REPLACE INTO ou LOAD DATA nos schemas atuais, nem arquivos com extensões zip, rar, 7z, gz, xlsx, csv, pdf, bak ou log nas árvores atuais. Esta triagem não equivale a revisão integral de conteúdo ou histórico; credenciais antigas, dados pessoais em outros formatos e direitos de publicação continuam pendentes.
