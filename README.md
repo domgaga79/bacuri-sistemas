@@ -20,7 +20,7 @@ O código de cada projeto é mantido em seu próprio repositório; este catálog
 
 **Site institucional:** [bacuridigital.com](https://bacuridigital.com) · [Código-fonte](https://github.com/domgaga79/bacuridigital-site) (importação parcial).
 
-**Balanço em 18/12/2026:** 55 repositórios na conta principal, todos com conteúdo; 49 públicos e 6 temporariamente privados para revisão de segurança. Esse total inclui projetos anteriores e o próprio catálogo.
+**Balanço em 19/12/2026:** 61 repositórios na conta principal: 55 projetos principais com conteúdo (49 públicos e 6 privados em revisão) e 6 arquivos históricos privados e arquivados. Os arquivos históricos não representam projetos adicionais.
 
 ## Engenharia e desenvolvimento de software
 
