@@ -19,6 +19,10 @@ O código de cada projeto é mantido em seu próprio repositório; este catálog
 
 **Balanço em 18/12/2026:** 55 repositórios na conta principal, todos com conteúdo; 49 públicos e 6 temporariamente privados para revisão de segurança. Esse total inclui projetos anteriores e o próprio catálogo.
 
+## Engenharia e desenvolvimento de software
+
+[Engenharia e estudos](engenharia/README.md) — seis projetos técnicos com foco em APIs, automação, arquitetura, segurança, testes, banco de dados e dados. Essa categoria é complementar ao inventário de 45 subdomínios e não deve ser somada à contagem de domínios.
+
 ## Projetos experimentais
 
 [Bacuri Labs](https://github.com/domgaga79/bacuri-labs) — seis utilitários e projetos históricos em pastas próprias, incluindo três builds web, Foguete, Gera PDF e AgroRadar.
