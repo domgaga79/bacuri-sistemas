@@ -312,3 +312,16 @@ Os seis privados receberam `.env.example` sem credenciais e regras adicionais de
 | o-pao-caseiro | [Aprovado](https://github.com/domgaga79/o-pao-caseiro/actions/runs/50521281748) | [Aprovado](https://github.com/domgaga79/o-pao-caseiro/actions/runs/50521281700) |
 
 A limpeza histórica e rotação de credenciais continuam pendentes; não houve deploy.
+
+## Reconstrução independente — 19/12/2026
+
+Seis projetos privados foram reconstruídos em repositórios independentes, mantendo os nomes principais e preservando os anteriores como arquivos privados. Foram validados 71 commits sanitizados e 585 arquivos PHP; os seis commits antigos consultados não foram encontrados nos novos repositórios. A verificação é amostral e não comprova ausência de todos os segredos. As 12 execuções de CI e auditoria histórica foram aprovadas nos novos repositórios. Permanecem pendentes a rotação de credenciais, a homologação funcional e a confirmação dos direitos de publicação. Não houve implantação em produção nem mudança para visibilidade pública.
+
+| Projeto | CI | Auditoria histórica |
+|---|---|---|
+| saldanha | [Aprovado](https://github.com/domgaga79/saldanha/actions/runs/50524717857) | [Aprovado](https://github.com/domgaga79/saldanha/actions/runs/50524720982) |
+| sabor-da-casa | [Aprovado](https://github.com/domgaga79/sabor-da-casa/actions/runs/50524726599) | [Aprovado](https://github.com/domgaga79/sabor-da-casa/actions/runs/50524730083) |
+| efemero | [Aprovado](https://github.com/domgaga79/efemero/actions/runs/50524734982) | [Aprovado](https://github.com/domgaga79/efemero/actions/runs/50524738700) |
+| brabo-acai | [Aprovado](https://github.com/domgaga79/brabo-acai/actions/runs/50524742803) | [Aprovado](https://github.com/domgaga79/brabo-acai/actions/runs/50524745943) |
+| acai | [Aprovado](https://github.com/domgaga79/acai/actions/runs/50524749960) | [Aprovado](https://github.com/domgaga79/acai/actions/runs/50524753335) |
+| o-pao-caseiro | [Aprovado](https://github.com/domgaga79/o-pao-caseiro/actions/runs/50524757983) | [Aprovado](https://github.com/domgaga79/o-pao-caseiro/actions/runs/50524760872) |
