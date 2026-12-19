@@ -26,7 +26,7 @@
 | Saldanha | [saldanha.bacuridigital.com](https://saldanha.bacuridigital.com) | [saldanha](https://github.com/domgaga79/saldanha) | Importado parcialmente; privado temporariamente |
 | Barra 163 | [barra163.bacuridigital.com](https://barra163.bacuridigital.com) | [barra163](https://github.com/domgaga79/barra163) | Importado; dois arquivos em revisão |
 | AgroSonar | [agrosonar.bacuridigital.com](https://agrosonar.bacuridigital.com) | [agrosonar](https://github.com/domgaga79/agrosonar) | Existente |
-| AgroRadar | [agroradar.bacuridigital.com](https://agroradar.bacuridigital.com) | A definir | A revisar |
+| AgroRadar | [agroradar.bacuridigital.com](https://agroradar.bacuridigital.com) | [bacuri-labs/agroradar](https://github.com/domgaga79/bacuri-labs/tree/main/agroradar) | Página histórica importada; API não incluída |
 | ChildCareTimeline | [childcaretimeline.bacuridigital.com](https://childcaretimeline.bacuridigital.com) | [ChildCareTimeline](https://github.com/domgaga79/ChildCareTimeline) | Existente |
 
 > Situações de importação registradas em 18/12/2026. A disponibilidade dos domínios e a equivalência com a versão em produção não foram verificadas.
