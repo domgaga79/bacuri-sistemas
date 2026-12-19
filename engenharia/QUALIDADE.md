@@ -125,11 +125,31 @@ Com esta expansão, **35 de 46 repositórios** possuem workflows versionados (37
 
 **Resultado: 46 de 46 repositórios públicos analisados possuem workflows versionados (48 arquivos).** O conjunto inclui a automação do perfil, que não é teste de aplicação. Os dez novos workflows de verificação passaram na primeira execução, e o NestJS passou após ajustes. As verificações têm escopos distintos e não garantem homologação, segurança ou cobertura funcional integral. Seis repositórios privados e três tutoriais permanecem fora deste levantamento.
 
+### Quinta expansão: instalação e validação SQL de nove sistemas comerciais
+
+Os guias individuais foram revisados a partir da estrutura publicada, sem alterar código de aplicação, credenciais ou bancos em produção. Os manuais antigos de Celularia e Dry Cleaning foram atualizados para apontar ao schema efetivamente versionado e remover a orientação de usar contas padrão inexistentes.
+
+| Sistema | Manual | Tabelas | Schema MariaDB |
+|---|---|---:|---|
+| Academia Express | [Manual](https://github.com/domgaga79/academia-express/blob/main/docs/INSTALACAO.md) | 20 | [Aprovado](https://github.com/domgaga79/academia-express/actions/runs/50429119231) |
+| Salonaria Express | [Manual](https://github.com/domgaga79/salonaria/blob/main/docs/INSTALACAO.md) | 15 | [Aprovado](https://github.com/domgaga79/salonaria/actions/runs/50429112316) |
+| Lavajato Express | [Manual](https://github.com/domgaga79/lavajato-express/blob/main/docs/INSTALACAO.md) | 12 | [Aprovado](https://github.com/domgaga79/lavajato-express/actions/runs/50429106183) |
+| Distribuidora Express | [Manual](https://github.com/domgaga79/distribuidora/blob/main/docs/INSTALACAO.md) | 19 | [Aprovado](https://github.com/domgaga79/distribuidora/actions/runs/50429099631) |
+| Veterinária Express | [Manual](https://github.com/domgaga79/veterinaria-express/blob/main/docs/INSTALACAO.md) | 15 | [Aprovado](https://github.com/domgaga79/veterinaria-express/actions/runs/50429105261) |
+| Celularia Express | [Manual](https://github.com/domgaga79/celularia/blob/main/docs/INSTALACAO.md) | 19 | [Aprovado](https://github.com/domgaga79/celularia/actions/runs/50429123257) |
+| Dry Cleaning Express | [Manual](https://github.com/domgaga79/dry-cleaning/blob/main/README_INSTALACAO.md) | 8 | [Aprovado](https://github.com/domgaga79/dry-cleaning/actions/runs/50429108661) |
+| Turismo Express | [Manual](https://github.com/domgaga79/turismo-express/blob/main/docs/INSTALACAO.md) | 10 | [Aprovado](https://github.com/domgaga79/turismo-express/actions/runs/50429117016) |
+| Coletaria Express | [Manual](https://github.com/domgaga79/coletaria/blob/main/docs/INSTALACAO.md) | 11 | [Aprovado](https://github.com/domgaga79/coletaria/actions/runs/50429113183) |
+
+Os nove workflows **MariaDB 10.11** foram aprovados na primeira execução: 129 tabelas criadas no conjunto de bancos isolados, lista esperada conferida e zero contas iniciais. O workflow usa somente credenciais fictícias internas ao container. Não executa o código PHP contra o banco, autenticação real ou testes de negócio; esses passos ainda requerem homologação. Os workflows PHP existentes foram preservados.
+
+**Total atualizado: 57 arquivos de workflow em 46 repositórios analisados.** A cobertura de presença de automação permanece em 100% desse conjunto; não corresponde a cobertura de testes de código.
+
 ## Inventário de documentação e automação
 
 | Repositório | README | Workflows localizados |
 |---|---|---|
-| [academia-express](https://github.com/domgaga79/academia-express) | Sim | [php-lint.yml](https://github.com/domgaga79/academia-express/blob/main/.github/workflows/php-lint.yml) |
+| [academia-express](https://github.com/domgaga79/academia-express) | Sim | [php-lint.yml](https://github.com/domgaga79/academia-express/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/academia-express/blob/main/.github/workflows/schema-check.yml) |
 | [agenda-app](https://github.com/domgaga79/agenda-app) | Sim | [tests.yml](https://github.com/domgaga79/agenda-app/blob/main/.github/workflows/tests.yml) |
 | [agrosonar](https://github.com/domgaga79/agrosonar) | Sim | [ci.yml](https://github.com/domgaga79/agrosonar/blob/main/.github/workflows/ci.yml) |
 | [asc-gestao-imobiliaria](https://github.com/domgaga79/asc-gestao-imobiliaria) | Sim | [ci.yml](https://github.com/domgaga79/asc-gestao-imobiliaria/blob/main/.github/workflows/ci.yml) |
@@ -142,21 +162,21 @@ Com esta expansão, **35 de 46 repositórios** possuem workflows versionados (37
 | [barra163](https://github.com/domgaga79/barra163) | Sim | [php-lint.yml](https://github.com/domgaga79/barra163/blob/main/.github/workflows/php-lint.yml) |
 | [bellas-dental](https://github.com/domgaga79/bellas-dental) | Sim | [php-lint.yml](https://github.com/domgaga79/bellas-dental/blob/main/.github/workflows/php-lint.yml) |
 | [bolsogame](https://github.com/domgaga79/bolsogame) | Sim | [web-check.yml](https://github.com/domgaga79/bolsogame/blob/main/.github/workflows/web-check.yml) |
-| [celularia](https://github.com/domgaga79/celularia) | Sim | [php-lint.yml](https://github.com/domgaga79/celularia/blob/main/.github/workflows/php-lint.yml) |
+| [celularia](https://github.com/domgaga79/celularia) | Sim | [php-lint.yml](https://github.com/domgaga79/celularia/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/celularia/blob/main/.github/workflows/schema-check.yml) |
 | [chaves-fight](https://github.com/domgaga79/chaves-fight) | Sim | [web-check.yml](https://github.com/domgaga79/chaves-fight/blob/main/.github/workflows/web-check.yml) |
 | [ChildCareTimeline](https://github.com/domgaga79/ChildCareTimeline) | Sim | [testes.yml](https://github.com/domgaga79/ChildCareTimeline/blob/main/.github/workflows/testes.yml) |
 | [clara-trancista](https://github.com/domgaga79/clara-trancista) | Sim | [php-lint.yml](https://github.com/domgaga79/clara-trancista/blob/main/.github/workflows/php-lint.yml) |
-| [coletaria](https://github.com/domgaga79/coletaria) | Sim | [php-lint.yml](https://github.com/domgaga79/coletaria/blob/main/.github/workflows/php-lint.yml) |
+| [coletaria](https://github.com/domgaga79/coletaria) | Sim | [php-lint.yml](https://github.com/domgaga79/coletaria/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/coletaria/blob/main/.github/workflows/schema-check.yml) |
 | [comandaria](https://github.com/domgaga79/comandaria) | Sim | [php-lint.yml](https://github.com/domgaga79/comandaria/blob/main/.github/workflows/php-lint.yml) |
 | [condominaria](https://github.com/domgaga79/condominaria) | Sim | [ci.yml](https://github.com/domgaga79/condominaria/blob/main/.github/workflows/ci.yml) |
 | [devflow-n8n](https://github.com/domgaga79/devflow-n8n) | Sim | [cd.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/cd.yml), [ci.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/ci.yml), [security.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/security.yml) |
-| [distribuidora](https://github.com/domgaga79/distribuidora) | Sim | [php-lint.yml](https://github.com/domgaga79/distribuidora/blob/main/.github/workflows/php-lint.yml) |
+| [distribuidora](https://github.com/domgaga79/distribuidora) | Sim | [php-lint.yml](https://github.com/domgaga79/distribuidora/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/distribuidora/blob/main/.github/workflows/schema-check.yml) |
 | [domgaga79](https://github.com/domgaga79/domgaga79) | Sim | [cobrinha.yml](https://github.com/domgaga79/domgaga79/blob/main/.github/workflows/cobrinha.yml) |
-| [dry-cleaning](https://github.com/domgaga79/dry-cleaning) | Sim | [php-lint.yml](https://github.com/domgaga79/dry-cleaning/blob/main/.github/workflows/php-lint.yml) |
+| [dry-cleaning](https://github.com/domgaga79/dry-cleaning) | Sim | [php-lint.yml](https://github.com/domgaga79/dry-cleaning/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/dry-cleaning/blob/main/.github/workflows/schema-check.yml) |
 | [escondidinho-amargosa](https://github.com/domgaga79/escondidinho-amargosa) | Sim | [php-lint.yml](https://github.com/domgaga79/escondidinho-amargosa/blob/main/.github/workflows/php-lint.yml) |
 | [flowdesk](https://github.com/domgaga79/flowdesk) | Sim | [ci.yml](https://github.com/domgaga79/flowdesk/blob/main/.github/workflows/ci.yml) |
 | [infantil](https://github.com/domgaga79/infantil) | Sim | [theme-lint.yml](https://github.com/domgaga79/infantil/blob/main/.github/workflows/theme-lint.yml) |
-| [lavajato-express](https://github.com/domgaga79/lavajato-express) | Sim | [php-lint.yml](https://github.com/domgaga79/lavajato-express/blob/main/.github/workflows/php-lint.yml) |
+| [lavajato-express](https://github.com/domgaga79/lavajato-express) | Sim | [php-lint.yml](https://github.com/domgaga79/lavajato-express/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/lavajato-express/blob/main/.github/workflows/schema-check.yml) |
 | [mecanica](https://github.com/domgaga79/mecanica) | Sim | [php-lint.yml](https://github.com/domgaga79/mecanica/blob/main/.github/workflows/php-lint.yml) |
 | [missflorida](https://github.com/domgaga79/missflorida) | Sim | [php-lint.yml](https://github.com/domgaga79/missflorida/blob/main/.github/workflows/php-lint.yml) |
 | [nestJS-backend](https://github.com/domgaga79/nestJS-backend) | Sim | [ci.yml](https://github.com/domgaga79/nestJS-backend/blob/master/.github/workflows/ci.yml) |
@@ -170,10 +190,10 @@ Com esta expansão, **35 de 46 repositórios** possuem workflows versionados (37
 | [rede-express](https://github.com/domgaga79/rede-express) | Sim | [quality.yml](https://github.com/domgaga79/rede-express/blob/main/.github/workflows/quality.yml) |
 | [redeecia-legado](https://github.com/domgaga79/redeecia-legado) | Sim | [php-lint.yml](https://github.com/domgaga79/redeecia-legado/blob/main/.github/workflows/php-lint.yml) |
 | [sac-gestao-imobiliaria](https://github.com/domgaga79/sac-gestao-imobiliaria) | Sim | [ci.yml](https://github.com/domgaga79/sac-gestao-imobiliaria/blob/main/.github/workflows/ci.yml) |
-| [salonaria](https://github.com/domgaga79/salonaria) | Sim | [php-lint.yml](https://github.com/domgaga79/salonaria/blob/main/.github/workflows/php-lint.yml) |
+| [salonaria](https://github.com/domgaga79/salonaria) | Sim | [php-lint.yml](https://github.com/domgaga79/salonaria/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/salonaria/blob/main/.github/workflows/schema-check.yml) |
 | [seu-novo-endereco-no-pontal](https://github.com/domgaga79/seu-novo-endereco-no-pontal) | Sim | [web-check.yml](https://github.com/domgaga79/seu-novo-endereco-no-pontal/blob/main/.github/workflows/web-check.yml) |
-| [turismo-express](https://github.com/domgaga79/turismo-express) | Sim | [php-lint.yml](https://github.com/domgaga79/turismo-express/blob/main/.github/workflows/php-lint.yml) |
-| [veterinaria-express](https://github.com/domgaga79/veterinaria-express) | Sim | [php-lint.yml](https://github.com/domgaga79/veterinaria-express/blob/main/.github/workflows/php-lint.yml) |
+| [turismo-express](https://github.com/domgaga79/turismo-express) | Sim | [php-lint.yml](https://github.com/domgaga79/turismo-express/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/turismo-express/blob/main/.github/workflows/schema-check.yml) |
+| [veterinaria-express](https://github.com/domgaga79/veterinaria-express) | Sim | [php-lint.yml](https://github.com/domgaga79/veterinaria-express/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/veterinaria-express/blob/main/.github/workflows/schema-check.yml) |
 | [zagaia](https://github.com/domgaga79/zagaia) | Sim | [web-check.yml](https://github.com/domgaga79/zagaia/blob/main/.github/workflows/web-check.yml) |
 
 ## Critérios para validar uma importação

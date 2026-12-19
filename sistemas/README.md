@@ -46,3 +46,21 @@ Exemplos de interfaces com dados demonstrativos. As imagens remetem aos respecti
 | Comandaria Express — atendimento | Bacuri PDV Offline — frente de caixa |
 |---|---|
 | [![Atendimento da Comandaria](https://raw.githubusercontent.com/domgaga79/comandaria/main/docs/telas/atendimento-com-logo.png)](https://github.com/domgaga79/comandaria) | [![Frente de caixa do PDV Offline](https://raw.githubusercontent.com/domgaga79/pdv-offline/main/assets/img/frente-de-caixa.png)](https://github.com/domgaga79/pdv-offline) |
+
+## Manuais de instalação e validação de banco
+
+Importações parciais com guias de instalação em ambiente novo e isolado. A verificação MariaDB cria somente a estrutura de tabelas e confirma ausência de usuários iniciais; não testa os fluxos de negócio nem realiza deploy.
+
+| Sistema | Manual | Tabelas | Schema MariaDB |
+|---|---|---:|---|
+| Academia Express | [Manual](https://github.com/domgaga79/academia-express/blob/main/docs/INSTALACAO.md) | 20 | [Aprovado](https://github.com/domgaga79/academia-express/actions/runs/50429119231) |
+| Salonaria Express | [Manual](https://github.com/domgaga79/salonaria/blob/main/docs/INSTALACAO.md) | 15 | [Aprovado](https://github.com/domgaga79/salonaria/actions/runs/50429112316) |
+| Lavajato Express | [Manual](https://github.com/domgaga79/lavajato-express/blob/main/docs/INSTALACAO.md) | 12 | [Aprovado](https://github.com/domgaga79/lavajato-express/actions/runs/50429106183) |
+| Distribuidora Express | [Manual](https://github.com/domgaga79/distribuidora/blob/main/docs/INSTALACAO.md) | 19 | [Aprovado](https://github.com/domgaga79/distribuidora/actions/runs/50429099631) |
+| Veterinária Express | [Manual](https://github.com/domgaga79/veterinaria-express/blob/main/docs/INSTALACAO.md) | 15 | [Aprovado](https://github.com/domgaga79/veterinaria-express/actions/runs/50429105261) |
+| Celularia Express | [Manual](https://github.com/domgaga79/celularia/blob/main/docs/INSTALACAO.md) | 19 | [Aprovado](https://github.com/domgaga79/celularia/actions/runs/50429123257) |
+| Dry Cleaning Express | [Manual](https://github.com/domgaga79/dry-cleaning/blob/main/README_INSTALACAO.md) | 8 | [Aprovado](https://github.com/domgaga79/dry-cleaning/actions/runs/50429108661) |
+| Turismo Express | [Manual](https://github.com/domgaga79/turismo-express/blob/main/docs/INSTALACAO.md) | 10 | [Aprovado](https://github.com/domgaga79/turismo-express/actions/runs/50429117016) |
+| Coletaria Express | [Manual](https://github.com/domgaga79/coletaria/blob/main/docs/INSTALACAO.md) | 11 | [Aprovado](https://github.com/domgaga79/coletaria/actions/runs/50429113183) |
+
+**Total: 129 tabelas verificadas em nove bancos descartáveis independentes.** Não há dados de produção nos testes. Os manuais incluem requisitos, configuração, conta de homologação e checklist funcional.
