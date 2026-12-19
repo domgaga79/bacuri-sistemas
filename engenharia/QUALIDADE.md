@@ -297,3 +297,18 @@ Foram enumerados 55 commits nas branches padrão consultadas e 53 definições C
 ### Revisão manual de diffs históricos
 
 A revisão de seis commits de correção confirmou 20 atribuições literais não vazias removidas de configurações de banco e SMTP (4 Saldanha, 4 O Pão Caseiro, 3 em cada um dos outros quatro). Não foram registrados valores. A validade das credenciais não foi verificada. A aprovação Gitleaks não elimina a necessidade de rotação e sanitização histórica. Preservar os repositórios privados até concluir a revisão e aprovar um procedimento de limpeza com backup privado e verificação de refs.
+
+### Revalidação após modelos de ambiente e regras de exclusão
+
+Os seis privados receberam `.env.example` sem credenciais e regras adicionais de `.gitignore`. A árvore atual não apresentou arquivos rastreados correspondentes a `.env` (exceto modelo), pem, key, p12, pfx, sql.gz ou sql.zip. Resultados:
+
+| Repositório | CI | Gitleaks |
+|---|---|---|
+| saldanha | [Aprovado](https://github.com/domgaga79/saldanha/actions/runs/50521269443) | [Aprovado](https://github.com/domgaga79/saldanha/actions/runs/50521269438) |
+| sabor-da-casa | [Aprovado](https://github.com/domgaga79/sabor-da-casa/actions/runs/50521261281) | [Aprovado](https://github.com/domgaga79/sabor-da-casa/actions/runs/50521261374) |
+| efemero | [Aprovado](https://github.com/domgaga79/efemero/actions/runs/50521266012) | [Aprovado](https://github.com/domgaga79/efemero/actions/runs/50521266063) |
+| brabo-acai | [Aprovado](https://github.com/domgaga79/brabo-acai/actions/runs/50521274010) | [Aprovado](https://github.com/domgaga79/brabo-acai/actions/runs/50521273935) |
+| acai | [Aprovado](https://github.com/domgaga79/acai/actions/runs/50521278448) | [Aprovado](https://github.com/domgaga79/acai/actions/runs/50521278495) |
+| o-pao-caseiro | [Aprovado](https://github.com/domgaga79/o-pao-caseiro/actions/runs/50521281748) | [Aprovado](https://github.com/domgaga79/o-pao-caseiro/actions/runs/50521281700) |
+
+A limpeza histórica e rotação de credenciais continuam pendentes; não houve deploy.
