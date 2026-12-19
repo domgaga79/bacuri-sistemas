@@ -11,7 +11,7 @@
 | ASC | [asc.bacuridigital.com](https://asc.bacuridigital.com) | [asc-gestao-imobiliaria](https://github.com/domgaga79/asc-gestao-imobiliaria) | Existente |
 | SAC | [sac.bacuridigital.com](https://sac.bacuridigital.com) | [sac-gestao-imobiliaria](https://github.com/domgaga79/sac-gestao-imobiliaria) | Existente |
 | Rede Express | [rede.bacuridigital.com](https://rede.bacuridigital.com) | [rede-express](https://github.com/domgaga79/rede-express) | Existente |
-| Rede & Cia (legado) | [redeecia.bacuridigital.com](https://redeecia.bacuridigital.com) | A definir | A revisar |
+| Rede & Cia (legado) | [redeecia.bacuridigital.com](https://redeecia.bacuridigital.com) | [redeecia-legado](https://github.com/domgaga79/redeecia-legado) | Importação histórica parcial; público |
 | Academia Express | [academia.bacuridigital.com](https://academia.bacuridigital.com) | [academia-express](https://github.com/domgaga79/academia-express) | Importado |
 | Salonaria | [salonaria.bacuridigital.com](https://salonaria.bacuridigital.com) | [salonaria](https://github.com/domgaga79/salonaria) | Importado |
 | Lava Jato Express | [lavajato.bacuridigital.com](https://lavajato.bacuridigital.com) | [lavajato-express](https://github.com/domgaga79/lavajato-express) | Importado |
