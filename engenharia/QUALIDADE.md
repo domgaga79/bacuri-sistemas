@@ -293,3 +293,7 @@ Os links privados exigem autorização. Aprovação do scanner não comprova aus
 ### Inventário complementar dos privados
 
 Foram enumerados 55 commits nas branches padrão consultadas e 53 definições CREATE TABLE nos seis schemas atuais (Saldanha 20, Sabor da Casa 4, Efêmero 4, Brabo Açaí 4, Açaí 4, O Pão Caseiro 17). Não foram encontradas instruções INSERT INTO, REPLACE INTO ou LOAD DATA nos schemas atuais, nem arquivos com extensões zip, rar, 7z, gz, xlsx, csv, pdf, bak ou log nas árvores atuais. Esta triagem não equivale a revisão integral de conteúdo ou histórico; credenciais antigas, dados pessoais em outros formatos e direitos de publicação continuam pendentes.
+
+### Revisão manual de diffs históricos
+
+A revisão de seis commits de correção confirmou 20 atribuições literais não vazias removidas de configurações de banco e SMTP (4 Saldanha, 4 O Pão Caseiro, 3 em cada um dos outros quatro). Não foram registrados valores. A validade das credenciais não foi verificada. A aprovação Gitleaks não elimina a necessidade de rotação e sanitização histórica. Preservar os repositórios privados até concluir a revisão e aprovar um procedimento de limpeza com backup privado e verificação de refs.
