@@ -13,17 +13,17 @@ Foram consultados 46 repositórios públicos da conta domgaga79, excluindo três
 
 ### Evidências de execuções
 
-| Projeto / automação | Última execução histórica localizada antes das correções | Evidência |
+| Projeto / automação | Última situação verificada (histórico indicado quando aplicável) | Evidência |
 |---|---|---|
 | Order Management API — testes | Sucesso (18/12) | [Run](https://github.com/domgaga79/order-management-api/actions/runs/33450043540) |
 | FlowDesk — CI | Sucesso (10/09) | [Run](https://github.com/domgaga79/flowdesk/actions/runs/34429544803) |
 | Order Management .NET — CI | Sucesso (21/09) | [Run](https://github.com/domgaga79/order-management-dotnet-angular/actions/runs/35611955655) |
 | ChildCareTimeline — testes | Sucesso (23/11) | [Run](https://github.com/domgaga79/ChildCareTimeline/actions/runs/45255064417) |
-| DevFlow — CI | Sucesso (16/09) | [Run](https://github.com/domgaga79/devflow-n8n/actions/runs/35146255374) |
+| DevFlow — CI | Sucesso (19/12); testes, builds e imagens Docker | [Run](https://github.com/domgaga79/devflow-n8n/actions/runs/50484443623) |
 | DevFlow — segurança | Sucesso (16/11) | [Run](https://github.com/domgaga79/devflow-n8n/actions/runs/43897110852) |
-| DevFlow — CD | Falha (16/09); publicação de imagens a investigar | [Run](https://github.com/domgaga79/devflow-n8n/actions/runs/35146494095) |
-| ASC — validação e pacote | Falha (04/12); lock truncado restaurado e diretórios Laravel adicionados em 18/12 | [Actions](https://github.com/domgaga79/asc-gestao-imobiliaria/actions) |
-| SAC — validação e pacote | Falha (04/12); diretórios Laravel adicionados em 18/12 | [Actions](https://github.com/domgaga79/sac-gestao-imobiliaria/actions) |
+| DevFlow — CD | Nova execução (19/12) em andamento; falha de setembro permanece histórica | [Run](https://github.com/domgaga79/devflow-n8n/actions/runs/50484632805) |
+| ASC — validação e pacote | Sucesso (19/12); smoke tests, estrutura Laravel e integridade do ZIP verificados | [Run](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50484441382) |
+| SAC — validação e pacote | Sucesso (19/12); smoke tests, estrutura Laravel e integridade do ZIP verificados | [Run](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50484445291) |
 | Perfil — geração de dados | Sucesso (18/12); não é teste da aplicação | [Run](https://github.com/domgaga79/domgaga79/actions/runs/50350399367) |
 
 ### Correções executadas em 18/12
@@ -254,3 +254,9 @@ As importações parciais, páginas comerciais, temas e builds históricos não 
 | dry-cleaning | 6 | [README](https://github.com/domgaga79/dry-cleaning#telas-do-sistema) | [Execução](https://github.com/domgaga79/dry-cleaning/actions/runs/50483934382) |
 | turismo-express | 6 | [README](https://github.com/domgaga79/turismo-express#telas-do-sistema) | [Execução](https://github.com/domgaga79/turismo-express/actions/runs/50483935325) |
 | coletaria | 6 | [README](https://github.com/domgaga79/coletaria#telas-do-sistema) | [Execução](https://github.com/domgaga79/coletaria/actions/runs/50483933828) |
+
+## Revalidação dos pacotes e publicação Docker — 19/12/2026
+
+- ASC e SAC: `package.sh` agora testa a integridade do ZIP, exige os diretórios `bootstrap/cache` e `storage` necessários ao Laravel (mesmo vazios) e rejeita `.env` real e arquivos de execução nesses diretórios. [ASC aprovado](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50484441382) e [SAC aprovado](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50484445291), ambos com artefatos cPanel. Não valida permissões do servidor real.
+- DevFlow: mantida publicação condicionada ao sucesso do CI. Adicionadas etiquetas OCI de origem/revisão, verificação do manifesto publicado e controle de concorrência; checkout sem persistência de credenciais. [CI aprovado](https://github.com/domgaga79/devflow-n8n/actions/runs/50484443623); [CD em andamento](https://github.com/domgaga79/devflow-n8n/actions/runs/50484632805). Logs de setembro expiraram; a causa original não está comprovada. Nenhum deploy em servidor de produção realizado nesta etapa.
+- Galerias: imagens já existentes de Barra 163 (homologação de outubro) e Rede Express (prévias históricas renderizadas) organizadas nos respectivos READMEs, com distinção da captura real atual do CRM. As 55 capturas da homologação dos nove sistemas permanecem publicadas; exemplos adicionados ao perfil e catálogo.
