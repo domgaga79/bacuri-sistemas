@@ -47,3 +47,7 @@ Os links de domínio correspondem ao inventário de hospedagem; sua disponibilid
 Versionar apenas código e ativos autorizados. Não incluir credenciais, dados pessoais, bancos de produção, arquivos de sessão, logs ou backups. Cada importação exige revisão de segurança prévia, especialmente por se tratar de repositórios públicos.
 
 Perfil: [domgaga79](https://github.com/domgaga79).
+
+## Qualidade de software
+
+[Inventário de documentação, GitHub Actions e roteiro de validação](engenharia/QUALIDADE.md) — diagnóstico de automações e critérios de homologação das importações.
