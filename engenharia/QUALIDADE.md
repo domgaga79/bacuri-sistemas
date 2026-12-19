@@ -32,7 +32,12 @@ Foram consultados 46 repositórios públicos da conta domgaga79, excluindo três
 - SAC: [diretórios de execução preservados](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/9141defcb66c319ad397d6bbe9fbd875abb710e4).
 - Novas execuções confirmaram sucesso na instalação de dependências, mas os testes HTTP falharam ao localizar um campo cujo HTML ganhou um atributo `id` antes de `name`: [ASC](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50425118648) e [SAC](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50425123677).
 - A busca do campo foi corrigida preservando a verificação da seleção e os demais asserts: [ASC](https://github.com/domgaga79/asc-gestao-imobiliaria/commit/e4f1d46d38e782145d277161ab41239ff280dad3) e [SAC](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/f2bce08df69f2c16a4e448d2a32e049d10e5c410). A aprovação completa dos pipelines deve ser confirmada nas novas execuções.
-- Na execução seguinte do ASC, os testes avançaram pela verificação de distribuição de leads e encontraram HTTP 500 ao abrir a lista de captações (`/painel/prospects`): [run 50425274811](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50425274811). Essa regressão de aplicação ainda precisa de diagnóstico. O [novo run do SAC](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50425277148) estava em andamento na última consulta.
+- Na execução seguinte do ASC, os testes avançaram pela verificação de distribuição de leads e encontraram HTTP 500 ao abrir a lista de captações (`/painel/prospects`): [run 50425274811](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50425274811). Essa regressão de aplicação ainda precisa de diagnóstico. O [novo run do SAC](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50425277148) encontrou um teste desatualizado no cadastro de membros.
+
+### Continuação das correções
+- ASC: [corrigida a expressão Blade dos filtros de situação](https://github.com/domgaga79/asc-gestao-imobiliaria/commit/f40bc2b6c3e8f72a1248345cbaadeb8cefe73681), uma causa identificada para o erro HTTP 500 na listagem.
+- SAC: [adaptado o teste ao fluxo de convite e redefinição de senha](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/ff81628fd8f54a45ce4196dc441cab110d8fcb62). Mailer isolado, token gerado apenas no banco de teste e redefinição exercitada via HTTP; envio real de e-mail não faz parte da verificação. As demais verificações de permissões e isolamento foram preservadas.
+- Ambos: aguardar a confirmação dos novos pipelines antes de considerar os sistemas homologados.
 
 ## Inventário de documentação e automação
 
