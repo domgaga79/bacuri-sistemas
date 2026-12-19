@@ -83,30 +83,50 @@ Com essa expansão, 17 dos 46 repositórios analisados possuem workflows (19 arq
 
 Com a segunda expansão, **25 de 46 repositórios** possuem workflows versionados (27 arquivos no total). As contagens anteriores são históricas, e não indicam homologação funcional completa.
 
+### Terceira expansão do CI
+
+- **Agenda:** a [primeira execução](https://github.com/domgaga79/agenda-app/actions/runs/50427187908) encontrou um único erro: fixture de agendamento externo usava o criador de outra empresa, corretamente bloqueado pelo TenantIntegrity. [Correção da fixture](https://github.com/domgaga79/agenda-app/commit/cfffaa9ad0dfb81c07f41e91cb13626983956ac9), sem alterar o controle de acesso; [CI aprovado: 154 testes, 1.247 assertions](https://github.com/domgaga79/agenda-app/actions/runs/50427362056).
+- **Condominaria:** [CI](https://github.com/domgaga79/condominaria/actions/runs/50427428095) aprovou instalação NPM, validação e geração Prisma, build API e build portal. ESLint encontrou 34 erros e 12 avisos; permanece obrigatório, sem ocultar as ocorrências. Não inclui smoke HTTP ou deploy.
+- **AgroSonar:** [CI inicial](https://github.com/domgaga79/agrosonar/actions/runs/50427434151) instalou Flutter e dependências, mas testes não aguardavam restauração de sessão e um teste usava o antigo MyApp. [Correção dos testes](https://github.com/domgaga79/agrosonar/commit/7866e5e8950ab22bf98708c516872013913eaf3b) simula SharedPreferences e adiciona regressão da sessão persistente. [Nova execução](https://github.com/domgaga79/agrosonar/actions/runs/50427615887) pendente na consulta; nenhum teste consulta a API real no CI.
+- **DevFlow CD:** revisão do workflow e etapas históricas confirma login GHCR aprovado e falha em Build and publish nas duas imagens. Logs expirados; não há causa comprovada. CI anterior compilava imagens sem publicação. Não foi reexecutado o CD nem alterado o repositório para evitar publicação automática.
+
+| Novos workflows de sintaxe PHP | Primeira execução |
+|---|---|
+| barbearia-do-juju | [Aprovado](https://github.com/domgaga79/barbearia-do-juju/actions/runs/50427499702) |
+| clara-trancista | [Aprovado](https://github.com/domgaga79/clara-trancista/actions/runs/50427506413) |
+| missflorida | [Aprovado](https://github.com/domgaga79/missflorida/actions/runs/50427503306) |
+| pextour | [Aprovado](https://github.com/domgaga79/pextour/actions/runs/50427502833) |
+| bellas-dental | [Aprovado](https://github.com/domgaga79/bellas-dental/actions/runs/50427520727) |
+| bacuri-labs | [Aprovado](https://github.com/domgaga79/bacuri-labs/actions/runs/50427513920) |
+| redeecia-legado | [Aprovado](https://github.com/domgaga79/redeecia-legado/actions/runs/50427518436) |
+| barbearia-do-pinguim | [Aprovado](https://github.com/domgaga79/barbearia-do-pinguim/actions/runs/50427515795) |
+
+Com esta expansão, **35 de 46 repositórios** possuem workflows versionados (37 arquivos no total). A presença de CI não significa homologação integral.
+
 ## Inventário de documentação e automação
 
 | Repositório | README | Workflows localizados |
 |---|---|---|
 | [academia-express](https://github.com/domgaga79/academia-express) | Sim | [php-lint.yml](https://github.com/domgaga79/academia-express/blob/main/.github/workflows/php-lint.yml) |
 | [agenda-app](https://github.com/domgaga79/agenda-app) | Sim | [tests.yml](https://github.com/domgaga79/agenda-app/blob/main/.github/workflows/tests.yml) |
-| [agrosonar](https://github.com/domgaga79/agrosonar) | Sim | Não localizado |
+| [agrosonar](https://github.com/domgaga79/agrosonar) | Sim | [ci.yml](https://github.com/domgaga79/agrosonar/blob/main/.github/workflows/ci.yml) |
 | [asc-gestao-imobiliaria](https://github.com/domgaga79/asc-gestao-imobiliaria) | Sim | [ci.yml](https://github.com/domgaga79/asc-gestao-imobiliaria/blob/main/.github/workflows/ci.yml) |
-| [bacuri-labs](https://github.com/domgaga79/bacuri-labs) | Sim | Não localizado |
+| [bacuri-labs](https://github.com/domgaga79/bacuri-labs) | Sim | [php-lint.yml](https://github.com/domgaga79/bacuri-labs/blob/main/.github/workflows/php-lint.yml) |
 | [bacuri-sistemas](https://github.com/domgaga79/bacuri-sistemas) | Sim | Não localizado |
 | [bacuri-sites](https://github.com/domgaga79/bacuri-sites) | Sim | Não localizado |
 | [bacuridigital-site](https://github.com/domgaga79/bacuridigital-site) | Sim | [php-lint.yml](https://github.com/domgaga79/bacuridigital-site/blob/main/.github/workflows/php-lint.yml) |
-| [barbearia-do-juju](https://github.com/domgaga79/barbearia-do-juju) | Sim | Não localizado |
-| [barbearia-do-pinguim](https://github.com/domgaga79/barbearia-do-pinguim) | Sim | Não localizado |
+| [barbearia-do-juju](https://github.com/domgaga79/barbearia-do-juju) | Sim | [php-lint.yml](https://github.com/domgaga79/barbearia-do-juju/blob/main/.github/workflows/php-lint.yml) |
+| [barbearia-do-pinguim](https://github.com/domgaga79/barbearia-do-pinguim) | Sim | [php-lint.yml](https://github.com/domgaga79/barbearia-do-pinguim/blob/main/.github/workflows/php-lint.yml) |
 | [barra163](https://github.com/domgaga79/barra163) | Sim | [php-lint.yml](https://github.com/domgaga79/barra163/blob/main/.github/workflows/php-lint.yml) |
-| [bellas-dental](https://github.com/domgaga79/bellas-dental) | Sim | Não localizado |
+| [bellas-dental](https://github.com/domgaga79/bellas-dental) | Sim | [php-lint.yml](https://github.com/domgaga79/bellas-dental/blob/main/.github/workflows/php-lint.yml) |
 | [bolsogame](https://github.com/domgaga79/bolsogame) | Sim | Não localizado |
 | [celularia](https://github.com/domgaga79/celularia) | Sim | [php-lint.yml](https://github.com/domgaga79/celularia/blob/main/.github/workflows/php-lint.yml) |
 | [chaves-fight](https://github.com/domgaga79/chaves-fight) | Sim | Não localizado |
 | [ChildCareTimeline](https://github.com/domgaga79/ChildCareTimeline) | Sim | [testes.yml](https://github.com/domgaga79/ChildCareTimeline/blob/main/.github/workflows/testes.yml) |
-| [clara-trancista](https://github.com/domgaga79/clara-trancista) | Sim | Não localizado |
+| [clara-trancista](https://github.com/domgaga79/clara-trancista) | Sim | [php-lint.yml](https://github.com/domgaga79/clara-trancista/blob/main/.github/workflows/php-lint.yml) |
 | [coletaria](https://github.com/domgaga79/coletaria) | Sim | [php-lint.yml](https://github.com/domgaga79/coletaria/blob/main/.github/workflows/php-lint.yml) |
 | [comandaria](https://github.com/domgaga79/comandaria) | Sim | [php-lint.yml](https://github.com/domgaga79/comandaria/blob/main/.github/workflows/php-lint.yml) |
-| [condominaria](https://github.com/domgaga79/condominaria) | Sim | Não localizado |
+| [condominaria](https://github.com/domgaga79/condominaria) | Sim | [ci.yml](https://github.com/domgaga79/condominaria/blob/main/.github/workflows/ci.yml) |
 | [devflow-n8n](https://github.com/domgaga79/devflow-n8n) | Sim | [cd.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/cd.yml), [ci.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/ci.yml), [security.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/security.yml) |
 | [distribuidora](https://github.com/domgaga79/distribuidora) | Sim | [php-lint.yml](https://github.com/domgaga79/distribuidora/blob/main/.github/workflows/php-lint.yml) |
 | [domgaga79](https://github.com/domgaga79/domgaga79) | Sim | [cobrinha.yml](https://github.com/domgaga79/domgaga79/blob/main/.github/workflows/cobrinha.yml) |
@@ -116,17 +136,17 @@ Com a segunda expansão, **25 de 46 repositórios** possuem workflows versionado
 | [infantil](https://github.com/domgaga79/infantil) | Sim | Não localizado |
 | [lavajato-express](https://github.com/domgaga79/lavajato-express) | Sim | [php-lint.yml](https://github.com/domgaga79/lavajato-express/blob/main/.github/workflows/php-lint.yml) |
 | [mecanica](https://github.com/domgaga79/mecanica) | Sim | [php-lint.yml](https://github.com/domgaga79/mecanica/blob/main/.github/workflows/php-lint.yml) |
-| [missflorida](https://github.com/domgaga79/missflorida) | Sim | Não localizado |
+| [missflorida](https://github.com/domgaga79/missflorida) | Sim | [php-lint.yml](https://github.com/domgaga79/missflorida/blob/main/.github/workflows/php-lint.yml) |
 | [nestJS-backend](https://github.com/domgaga79/nestJS-backend) | Sim | Não localizado |
 | [odonto-vitta](https://github.com/domgaga79/odonto-vitta) | Sim | Não localizado |
 | [order-management-api](https://github.com/domgaga79/order-management-api) | Sim | [tests.yml](https://github.com/domgaga79/order-management-api/blob/main/.github/workflows/tests.yml) |
 | [order-management-dotnet-angular](https://github.com/domgaga79/order-management-dotnet-angular) | Sim | [ci.yml](https://github.com/domgaga79/order-management-dotnet-angular/blob/main/.github/workflows/ci.yml) |
 | [pdv-offline](https://github.com/domgaga79/pdv-offline) | Sim | Não localizado |
-| [pextour](https://github.com/domgaga79/pextour) | Sim | Não localizado |
+| [pextour](https://github.com/domgaga79/pextour) | Sim | [php-lint.yml](https://github.com/domgaga79/pextour/blob/main/.github/workflows/php-lint.yml) |
 | [python-raspagem-de-dados](https://github.com/domgaga79/python-raspagem-de-dados) | Sim | Não localizado |
 | [rango](https://github.com/domgaga79/rango) | Sim | [php-lint.yml](https://github.com/domgaga79/rango/blob/main/.github/workflows/php-lint.yml) |
 | [rede-express](https://github.com/domgaga79/rede-express) | Sim | [quality.yml](https://github.com/domgaga79/rede-express/blob/main/.github/workflows/quality.yml) |
-| [redeecia-legado](https://github.com/domgaga79/redeecia-legado) | Sim | Não localizado |
+| [redeecia-legado](https://github.com/domgaga79/redeecia-legado) | Sim | [php-lint.yml](https://github.com/domgaga79/redeecia-legado/blob/main/.github/workflows/php-lint.yml) |
 | [sac-gestao-imobiliaria](https://github.com/domgaga79/sac-gestao-imobiliaria) | Sim | [ci.yml](https://github.com/domgaga79/sac-gestao-imobiliaria/blob/main/.github/workflows/ci.yml) |
 | [salonaria](https://github.com/domgaga79/salonaria) | Sim | [php-lint.yml](https://github.com/domgaga79/salonaria/blob/main/.github/workflows/php-lint.yml) |
 | [seu-novo-endereco-no-pontal](https://github.com/domgaga79/seu-novo-endereco-no-pontal) | Sim | Não localizado |
