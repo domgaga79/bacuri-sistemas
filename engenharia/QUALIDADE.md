@@ -155,6 +155,25 @@ Os nove workflows **MariaDB 10.11** foram aprovados na primeira execução: 129 
 
 **Total atualizado: 58 arquivos de workflow em 46 repositórios analisados.** O sucesso do piloto não implica homologação completa.
 
+## Sétima expansão — autenticação dos sistemas comerciais (19/12/2026)
+
+O teste piloto foi replicado para os oito demais sistemas, com bancos descartáveis, administrador ativo/inativo fictício, senha aleatória e HTTP em loopback. As oito execuções de autenticação foram aprovadas.
+
+| Projeto | Execução HTTP |
+|---|---|
+| salonaria | [Aprovado](https://github.com/domgaga79/salonaria/actions/runs/50482178673) |
+| lavajato-express | [Aprovado](https://github.com/domgaga79/lavajato-express/actions/runs/50482181767) |
+| distribuidora | [Aprovado](https://github.com/domgaga79/distribuidora/actions/runs/50482190195) |
+| veterinaria-express | [Aprovado](https://github.com/domgaga79/veterinaria-express/actions/runs/50482178240) |
+| celularia | [Aprovado](https://github.com/domgaga79/celularia/actions/runs/50482183862) |
+| dry-cleaning | [Aprovado](https://github.com/domgaga79/dry-cleaning/actions/runs/50482174156) |
+| turismo-express | [Aprovado](https://github.com/domgaga79/turismo-express/actions/runs/50482186350) |
+| coletaria | [Aprovado](https://github.com/domgaga79/coletaria/actions/runs/50482189117) |
+
+Correções versionadas: remoção de credenciais padrão exibidas ou preenchidas no login; renovação de sessão em Salonaria, Dry Cleaning e Turismo; rejeição de token CSRF vazio em Salonaria e Lavajato; proteção CSRF no login e limpeza da sessão no logout do Turismo. Nenhuma instalação, banco ou senha de produção foi alterada.
+
+**Total atualizado: 66 arquivos de workflow em 46 repositórios analisados.** Autenticação, dashboard e logout foram exercitados; autorização por perfil e fluxos de negócio ainda exigem testes específicos.
+
 ## Inventário de documentação e automação
 
 | Repositório | README | Workflows localizados |
@@ -172,21 +191,21 @@ Os nove workflows **MariaDB 10.11** foram aprovados na primeira execução: 129 
 | [barra163](https://github.com/domgaga79/barra163) | Sim | [php-lint.yml](https://github.com/domgaga79/barra163/blob/main/.github/workflows/php-lint.yml) |
 | [bellas-dental](https://github.com/domgaga79/bellas-dental) | Sim | [php-lint.yml](https://github.com/domgaga79/bellas-dental/blob/main/.github/workflows/php-lint.yml) |
 | [bolsogame](https://github.com/domgaga79/bolsogame) | Sim | [web-check.yml](https://github.com/domgaga79/bolsogame/blob/main/.github/workflows/web-check.yml) |
-| [celularia](https://github.com/domgaga79/celularia) | Sim | [php-lint.yml](https://github.com/domgaga79/celularia/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/celularia/blob/main/.github/workflows/schema-check.yml) |
+| [celularia](https://github.com/domgaga79/celularia) | Sim | [php-lint.yml](https://github.com/domgaga79/celularia/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/celularia/blob/main/.github/workflows/schema-check.yml), [auth-check.yml](https://github.com/domgaga79/celularia/blob/main/.github/workflows/auth-check.yml) |
 | [chaves-fight](https://github.com/domgaga79/chaves-fight) | Sim | [web-check.yml](https://github.com/domgaga79/chaves-fight/blob/main/.github/workflows/web-check.yml) |
 | [ChildCareTimeline](https://github.com/domgaga79/ChildCareTimeline) | Sim | [testes.yml](https://github.com/domgaga79/ChildCareTimeline/blob/main/.github/workflows/testes.yml) |
 | [clara-trancista](https://github.com/domgaga79/clara-trancista) | Sim | [php-lint.yml](https://github.com/domgaga79/clara-trancista/blob/main/.github/workflows/php-lint.yml) |
-| [coletaria](https://github.com/domgaga79/coletaria) | Sim | [php-lint.yml](https://github.com/domgaga79/coletaria/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/coletaria/blob/main/.github/workflows/schema-check.yml) |
+| [coletaria](https://github.com/domgaga79/coletaria) | Sim | [php-lint.yml](https://github.com/domgaga79/coletaria/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/coletaria/blob/main/.github/workflows/schema-check.yml), [auth-check.yml](https://github.com/domgaga79/coletaria/blob/main/.github/workflows/auth-check.yml) |
 | [comandaria](https://github.com/domgaga79/comandaria) | Sim | [php-lint.yml](https://github.com/domgaga79/comandaria/blob/main/.github/workflows/php-lint.yml) |
 | [condominaria](https://github.com/domgaga79/condominaria) | Sim | [ci.yml](https://github.com/domgaga79/condominaria/blob/main/.github/workflows/ci.yml) |
 | [devflow-n8n](https://github.com/domgaga79/devflow-n8n) | Sim | [cd.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/cd.yml), [ci.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/ci.yml), [security.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/security.yml) |
-| [distribuidora](https://github.com/domgaga79/distribuidora) | Sim | [php-lint.yml](https://github.com/domgaga79/distribuidora/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/distribuidora/blob/main/.github/workflows/schema-check.yml) |
+| [distribuidora](https://github.com/domgaga79/distribuidora) | Sim | [php-lint.yml](https://github.com/domgaga79/distribuidora/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/distribuidora/blob/main/.github/workflows/schema-check.yml), [auth-check.yml](https://github.com/domgaga79/distribuidora/blob/main/.github/workflows/auth-check.yml) |
 | [domgaga79](https://github.com/domgaga79/domgaga79) | Sim | [cobrinha.yml](https://github.com/domgaga79/domgaga79/blob/main/.github/workflows/cobrinha.yml) |
-| [dry-cleaning](https://github.com/domgaga79/dry-cleaning) | Sim | [php-lint.yml](https://github.com/domgaga79/dry-cleaning/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/dry-cleaning/blob/main/.github/workflows/schema-check.yml) |
+| [dry-cleaning](https://github.com/domgaga79/dry-cleaning) | Sim | [php-lint.yml](https://github.com/domgaga79/dry-cleaning/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/dry-cleaning/blob/main/.github/workflows/schema-check.yml), [auth-check.yml](https://github.com/domgaga79/dry-cleaning/blob/main/.github/workflows/auth-check.yml) |
 | [escondidinho-amargosa](https://github.com/domgaga79/escondidinho-amargosa) | Sim | [php-lint.yml](https://github.com/domgaga79/escondidinho-amargosa/blob/main/.github/workflows/php-lint.yml) |
 | [flowdesk](https://github.com/domgaga79/flowdesk) | Sim | [ci.yml](https://github.com/domgaga79/flowdesk/blob/main/.github/workflows/ci.yml) |
 | [infantil](https://github.com/domgaga79/infantil) | Sim | [theme-lint.yml](https://github.com/domgaga79/infantil/blob/main/.github/workflows/theme-lint.yml) |
-| [lavajato-express](https://github.com/domgaga79/lavajato-express) | Sim | [php-lint.yml](https://github.com/domgaga79/lavajato-express/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/lavajato-express/blob/main/.github/workflows/schema-check.yml) |
+| [lavajato-express](https://github.com/domgaga79/lavajato-express) | Sim | [php-lint.yml](https://github.com/domgaga79/lavajato-express/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/lavajato-express/blob/main/.github/workflows/schema-check.yml), [auth-check.yml](https://github.com/domgaga79/lavajato-express/blob/main/.github/workflows/auth-check.yml) |
 | [mecanica](https://github.com/domgaga79/mecanica) | Sim | [php-lint.yml](https://github.com/domgaga79/mecanica/blob/main/.github/workflows/php-lint.yml) |
 | [missflorida](https://github.com/domgaga79/missflorida) | Sim | [php-lint.yml](https://github.com/domgaga79/missflorida/blob/main/.github/workflows/php-lint.yml) |
 | [nestJS-backend](https://github.com/domgaga79/nestJS-backend) | Sim | [ci.yml](https://github.com/domgaga79/nestJS-backend/blob/master/.github/workflows/ci.yml) |
@@ -200,10 +219,10 @@ Os nove workflows **MariaDB 10.11** foram aprovados na primeira execução: 129 
 | [rede-express](https://github.com/domgaga79/rede-express) | Sim | [quality.yml](https://github.com/domgaga79/rede-express/blob/main/.github/workflows/quality.yml) |
 | [redeecia-legado](https://github.com/domgaga79/redeecia-legado) | Sim | [php-lint.yml](https://github.com/domgaga79/redeecia-legado/blob/main/.github/workflows/php-lint.yml) |
 | [sac-gestao-imobiliaria](https://github.com/domgaga79/sac-gestao-imobiliaria) | Sim | [ci.yml](https://github.com/domgaga79/sac-gestao-imobiliaria/blob/main/.github/workflows/ci.yml) |
-| [salonaria](https://github.com/domgaga79/salonaria) | Sim | [php-lint.yml](https://github.com/domgaga79/salonaria/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/salonaria/blob/main/.github/workflows/schema-check.yml) |
+| [salonaria](https://github.com/domgaga79/salonaria) | Sim | [php-lint.yml](https://github.com/domgaga79/salonaria/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/salonaria/blob/main/.github/workflows/schema-check.yml), [auth-check.yml](https://github.com/domgaga79/salonaria/blob/main/.github/workflows/auth-check.yml) |
 | [seu-novo-endereco-no-pontal](https://github.com/domgaga79/seu-novo-endereco-no-pontal) | Sim | [web-check.yml](https://github.com/domgaga79/seu-novo-endereco-no-pontal/blob/main/.github/workflows/web-check.yml) |
-| [turismo-express](https://github.com/domgaga79/turismo-express) | Sim | [php-lint.yml](https://github.com/domgaga79/turismo-express/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/turismo-express/blob/main/.github/workflows/schema-check.yml) |
-| [veterinaria-express](https://github.com/domgaga79/veterinaria-express) | Sim | [php-lint.yml](https://github.com/domgaga79/veterinaria-express/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/veterinaria-express/blob/main/.github/workflows/schema-check.yml) |
+| [turismo-express](https://github.com/domgaga79/turismo-express) | Sim | [php-lint.yml](https://github.com/domgaga79/turismo-express/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/turismo-express/blob/main/.github/workflows/schema-check.yml), [auth-check.yml](https://github.com/domgaga79/turismo-express/blob/main/.github/workflows/auth-check.yml) |
+| [veterinaria-express](https://github.com/domgaga79/veterinaria-express) | Sim | [php-lint.yml](https://github.com/domgaga79/veterinaria-express/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/veterinaria-express/blob/main/.github/workflows/schema-check.yml), [auth-check.yml](https://github.com/domgaga79/veterinaria-express/blob/main/.github/workflows/auth-check.yml) |
 | [zagaia](https://github.com/domgaga79/zagaia) | Sim | [web-check.yml](https://github.com/domgaga79/zagaia/blob/main/.github/workflows/web-check.yml) |
 
 ## Critérios para validar uma importação
