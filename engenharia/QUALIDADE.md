@@ -26,6 +26,13 @@ Foram consultados 46 repositórios públicos da conta domgaga79, excluindo três
 | SAC — validação e pacote | Falha (04/12); diretórios Laravel adicionados em 18/12 | [Actions](https://github.com/domgaga79/sac-gestao-imobiliaria/actions) |
 | Perfil — geração de dados | Sucesso (18/12); não é teste da aplicação | [Run](https://github.com/domgaga79/domgaga79/actions/runs/50350399367) |
 
+### Correções executadas em 18/12
+
+- ASC: [restauração do lock e diretórios de execução](https://github.com/domgaga79/asc-gestao-imobiliaria/commit/88029115fb67465fa3efe0ed34c58f82668b0a66). O lock restaurado tem 74 pacotes, hash de dependências e prefixo idênticos ao arquivo parcial anterior.
+- SAC: [diretórios de execução preservados](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/9141defcb66c319ad397d6bbe9fbd875abb710e4).
+- Novas execuções confirmaram sucesso na instalação de dependências, mas os testes HTTP falharam ao localizar um campo cujo HTML ganhou um atributo `id` antes de `name`: [ASC](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50425118648) e [SAC](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50425123677).
+- A busca do campo foi corrigida preservando a verificação da seleção e os demais asserts: [ASC](https://github.com/domgaga79/asc-gestao-imobiliaria/commit/e4f1d46d38e782145d277161ab41239ff280dad3) e [SAC](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/f2bce08df69f2c16a4e448d2a32e049d10e5c410). A aprovação completa dos pipelines deve ser confirmada nas novas execuções.
+
 ## Inventário de documentação e automação
 
 | Repositório | README | Workflows localizados |
