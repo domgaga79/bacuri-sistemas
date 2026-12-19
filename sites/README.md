@@ -20,6 +20,6 @@
 | Seu Novo Endereço no Pontal | [seunovoendereconopontal.bacuridigital.com](https://seunovoendereconopontal.bacuridigital.com) | [seu-novo-endereco-no-pontal](https://github.com/domgaga79/seu-novo-endereco-no-pontal) | Importado parcialmente; público |
 | Açaí | [acai.bacuridigital.com](https://acai.bacuridigital.com) | [acai](https://github.com/domgaga79/acai) | Importado parcialmente; privado temporariamente |
 | Clara Trancista | [claratrancista.bacuridigital.com](https://claratrancista.bacuridigital.com) | [clara-trancista](https://github.com/domgaga79/clara-trancista) | Importado parcialmente; público |
-| Miss Florida | [missflorida.bacuridigital.com](https://missflorida.bacuridigital.com) | A definir | Preparado; criação pendente |
+| Miss Florida | [missflorida.bacuridigital.com](https://missflorida.bacuridigital.com) | [missflorida](https://github.com/domgaga79/missflorida) | Tema e extensão importados; público |
 
 > Situações de importação registradas em 18/12/2026. A disponibilidade dos domínios e a equivalência com a versão em produção não foram verificadas.
