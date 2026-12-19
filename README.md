@@ -1,5 +1,8 @@
 # Bacuri Digital — Catálogo de sistemas
 
+[![Validação CI](https://github.com/domgaga79/bacuri-sistemas/actions/workflows/docs-check.yml/badge.svg)](https://github.com/domgaga79/bacuri-sistemas/actions/workflows/docs-check.yml)
+
+
 Índice central de repositórios e projetos associados ao domínio [bacuridigital.com](https://bacuridigital.com).
 
 O código de cada projeto é mantido em seu próprio repositório; este catálogo não substitui o histórico Git dos sistemas.
@@ -51,3 +54,7 @@ Perfil: [domgaga79](https://github.com/domgaga79).
 ## Qualidade de software
 
 [Inventário de documentação, GitHub Actions e roteiro de validação](engenharia/QUALIDADE.md) — diagnóstico de automações e critérios de homologação das importações.
+
+## Validação automatizada
+
+Verifica a existência dos destinos de links Markdown relativos no catálogo. Não consulta links externos nem valida âncoras ou conteúdo. [Acompanhar execução](https://github.com/domgaga79/bacuri-sistemas/actions/workflows/docs-check.yml).

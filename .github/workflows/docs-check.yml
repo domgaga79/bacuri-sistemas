@@ -1,0 +1,41 @@
+name: Documentacao - links locais
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verificar destinos Markdown relativos
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          from urllib.parse import unquote, urlsplit
+          import subprocess
+
+          errors = []
+          count = 0
+          for p in subprocess.check_output(['git','ls-files','-z','--','*.md']).split(b'\0'):
+              if not p:
+                  continue
+              path = Path(p.decode())
+              content = re.sub(r'(?ms)^\s*```.*?^\s*```[^\n]*', '', path.read_text(encoding='utf-8'))
+              for match in re.finditer(r'\]\(([^\s)]+)\)', content):
+                  target = urlsplit(match[1])
+                  if target.scheme or target.netloc or not target.path:
+                      continue
+                  count += 1
+                  if not (path.parent / unquote(target.path)).exists():
+                      errors.append(f'{path}: {target.path}')
+          print(f'{count} destinos locais verificados')
+          if errors:
+              raise SystemExit('\n'.join(errors))
+          PY
