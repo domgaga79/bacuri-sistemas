@@ -65,7 +65,7 @@ Com essa expansão, 17 dos 46 repositórios analisados possuem workflows (19 arq
 
 ### Segunda expansão do CI
 
-- SAC: [execução](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50426591947) confirmou o fluxo HTTP e isolamento multi-tenant, mas encontrou HTTP 429 ao iniciar a suíte Legaliza. [Ajuste dos testes](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/a34471a94386ab7a4a6ab52c7f47d476cd577d90) respeita a janela de login e usa o fluxo de convite para o operador Legaliza, sem desativar o limite de tentativas. [Nova execução](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50426965899) ainda em andamento na consulta.
+- SAC: [execução](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50426591947) confirmou o fluxo HTTP e isolamento multi-tenant, mas encontrou HTTP 429 ao iniciar a suíte Legaliza. [Ajuste dos testes](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/a34471a94386ab7a4a6ab52c7f47d476cd577d90) respeita a janela de login e usa o fluxo de convite para o operador Legaliza, sem desativar o limite de tentativas. [Nova execução integralmente aprovada](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50426965899): instalação Composer, smoke HTTP e Legaliza em MariaDB, empacotamento cPanel e publicação do artefato de CI.
 - Seis novos workflows de lint PHP 8.4 foram adicionados com badges e sem deploy. Resultados iniciais:
 
 | Projeto | Execução |
@@ -77,16 +77,18 @@ Com essa expansão, 17 dos 46 repositórios analisados possuem workflows (19 arq
 | escondidinho-amargosa | [Aprovado](https://github.com/domgaga79/escondidinho-amargosa/actions/runs/50427030510) |
 | bacuridigital-site | [Aprovado](https://github.com/domgaga79/bacuridigital-site/actions/runs/50427028704) |
 
-- Rede Express: novo [workflow de qualidade](https://github.com/domgaga79/rede-express/actions/workflows/quality.yml) com lint e cinco testes isolados (cálculo, segurança de sessão/login, validação histórica, listagens e qualidade cadastral). Execução ainda não confirmada. Não utiliza banco nem credenciais de produção.
+- Rede Express: novo [workflow de qualidade](https://github.com/domgaga79/rede-express/actions/workflows/quality.yml) com lint e cinco testes isolados (cálculo, segurança de sessão/login, validação histórica, listagens e qualidade cadastral). [Primeira execução aprovada](https://github.com/domgaga79/rede-express/actions/runs/50427081987). Não utiliza banco nem credenciais de produção.
 
-Com a segunda expansão, **24 de 46 repositórios** possuem workflows versionados (26 arquivos no total). As contagens anteriores são históricas, e não indicam homologação funcional completa.
+- Agenda: [workflow PHPUnit](https://github.com/domgaga79/agenda-app/actions/workflows/tests.yml) com dependências do lock, SQLite em memória e ambiente de teste; [primeira execução](https://github.com/domgaga79/agenda-app/actions/runs/50427187908) iniciada, aprovação pendente.
+
+Com a segunda expansão, **25 de 46 repositórios** possuem workflows versionados (27 arquivos no total). As contagens anteriores são históricas, e não indicam homologação funcional completa.
 
 ## Inventário de documentação e automação
 
 | Repositório | README | Workflows localizados |
 |---|---|---|
 | [academia-express](https://github.com/domgaga79/academia-express) | Sim | [php-lint.yml](https://github.com/domgaga79/academia-express/blob/main/.github/workflows/php-lint.yml) |
-| [agenda-app](https://github.com/domgaga79/agenda-app) | Sim | Não localizado |
+| [agenda-app](https://github.com/domgaga79/agenda-app) | Sim | [tests.yml](https://github.com/domgaga79/agenda-app/blob/main/.github/workflows/tests.yml) |
 | [agrosonar](https://github.com/domgaga79/agrosonar) | Sim | Não localizado |
 | [asc-gestao-imobiliaria](https://github.com/domgaga79/asc-gestao-imobiliaria) | Sim | [ci.yml](https://github.com/domgaga79/asc-gestao-imobiliaria/blob/main/.github/workflows/ci.yml) |
 | [bacuri-labs](https://github.com/domgaga79/bacuri-labs) | Sim | Não localizado |
