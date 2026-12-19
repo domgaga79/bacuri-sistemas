@@ -13,6 +13,18 @@ Projetos técnicos do portfólio de Iuri Abreu Garcia. Esta categoria complement
 | Backend ERP | NestJS, Prisma, PostgreSQL, JWT, validação e módulos de negócio | [nestJS-backend](https://github.com/domgaga79/nestJS-backend) |
 | Raspagem de dados | Python, coleta e organização de registros CSV, deduplicação | [python-raspagem-de-dados](https://github.com/domgaga79/python-raspagem-de-dados) |
 
+## Galeria técnica
+
+Capturas já presentes nos repositórios, com interfaces demonstrativas de engenharia, catálogo e auditoria.
+
+| DevFlow — visão geral | DevFlow — análise de risco |
+|---|---|
+| [![Visão geral do DevFlow](https://raw.githubusercontent.com/domgaga79/devflow-n8n/main/docs/screenshots/overview.png)](https://github.com/domgaga79/devflow-n8n) | [![Análise de risco do DevFlow](https://raw.githubusercontent.com/domgaga79/devflow-n8n/main/docs/screenshots/risk-analysis.png)](https://github.com/domgaga79/devflow-n8n) |
+
+| FlowDesk — auditoria de estoque | Order Management .NET — cadastro de produtos |
+|---|---|
+| [![Auditoria de estoque do FlowDesk](https://raw.githubusercontent.com/domgaga79/flowdesk/main/docs/screenshots/inventory.png)](https://github.com/domgaga79/flowdesk) | [![Cadastro de produtos no Order Management](https://raw.githubusercontent.com/domgaga79/order-management-dotnet-angular/main/docs/screenshots/03-products.png)](https://github.com/domgaga79/order-management-dotnet-angular) |
+
 ## Explorar também
 
 - [Bacuri Labs](https://github.com/domgaga79/bacuri-labs): utilitários e experimentos históricos.
