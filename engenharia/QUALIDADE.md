@@ -271,3 +271,5 @@ Após o proprietário conceder permissão ao repositório nos dois pacotes GHCR,
 - [SAC: captura aprovada](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50489231104) — [sete telas publicadas](https://github.com/domgaga79/sac-gestao-imobiliaria#capturas-de-tela).
 
 Os testes executam as aplicações reais com MariaDB descartável, dados fictícios e Chromium, verificando CSS, marca, resposta HTTP e conteúdo de cada tela. O roteador de testes foi ajustado para servir recursos estáticos. A marca SAC é exibida com o tenant-piloto ASC ativo. Os workflows de galeria são manuais e geram um artefato de imagens; não fazem deploy. Total acumulado nesta etapa: 69 capturas novas nos nove sistemas importados e nos dois imobiliários, sem contar galerias anteriores de outros projetos.
+
+- Validação e pacote após publicação das galerias: [ASC aprovado](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50489598298) e [SAC aprovado](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50489538803).
