@@ -23,6 +23,11 @@ O código de cada projeto é mantido em seu próprio repositório; este catálog
 
 [Engenharia e estudos](engenharia/README.md) — seis projetos técnicos com foco em APIs, automação, arquitetura, segurança, testes, banco de dados e dados. Essa categoria é complementar ao inventário de 45 subdomínios e não deve ser somada à contagem de domínios.
 
+## Galerias de demonstração
+
+- [Interfaces dos sistemas de negócio](sistemas/README.md#galeria-de-sistemas) — CRM, orçamentos, catálogo imobiliário, administração, atendimento e PDV.
+- [Interfaces dos projetos de engenharia](engenharia/README.md#galeria-técnica) — análise de risco, automação, catálogo de produtos e auditoria de estoque.
+
 ## Projetos experimentais
 
 [Bacuri Labs](https://github.com/domgaga79/bacuri-labs) — seis utilitários e projetos históricos em pastas próprias, incluindo três builds web, Foguete, Gera PDF e AgroRadar.
