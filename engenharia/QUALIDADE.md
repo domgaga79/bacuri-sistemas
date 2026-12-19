@@ -273,3 +273,19 @@ Após o proprietário conceder permissão ao repositório nos dois pacotes GHCR,
 Os testes executam as aplicações reais com MariaDB descartável, dados fictícios e Chromium, verificando CSS, marca, resposta HTTP e conteúdo de cada tela. O roteador de testes foi ajustado para servir recursos estáticos. A marca SAC é exibida com o tenant-piloto ASC ativo. Os workflows de galeria são manuais e geram um artefato de imagens; não fazem deploy. Total acumulado nesta etapa: 69 capturas novas nos nove sistemas importados e nos dois imobiliários, sem contar galerias anteriores de outros projetos.
 
 - Validação e pacote após publicação das galerias: [ASC aprovado](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50489598298) e [SAC aprovado](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50489538803).
+
+
+## 19/12/2026 — validação dos seis repositórios privados
+
+Foram externalizadas configurações principais de banco, conexões adicionais e SMTP em 19 arquivos de código, com documentação de migração nos seis projetos. O CI de sintaxe e schema e o novo workflow Gitleaks (histórico disponível, saída redigida) passaram nas revisões consultadas.
+
+| Repositório | CI | Gitleaks |
+|---|---|---|
+| saldanha | [Aprovado](https://github.com/domgaga79/saldanha/actions/runs/50520473895) | [Aprovado](https://github.com/domgaga79/saldanha/actions/runs/50520473908) |
+| sabor-da-casa | [Aprovado](https://github.com/domgaga79/sabor-da-casa/actions/runs/50520477384) | [Aprovado](https://github.com/domgaga79/sabor-da-casa/actions/runs/50520477403) |
+| efemero | [Aprovado](https://github.com/domgaga79/efemero/actions/runs/50520480861) | [Aprovado](https://github.com/domgaga79/efemero/actions/runs/50520480830) |
+| brabo-acai | [Aprovado](https://github.com/domgaga79/brabo-acai/actions/runs/50520483829) | [Aprovado](https://github.com/domgaga79/brabo-acai/actions/runs/50520483826) |
+| acai | [Aprovado](https://github.com/domgaga79/acai/actions/runs/50520486827) | [Aprovado](https://github.com/domgaga79/acai/actions/runs/50520486791) |
+| o-pao-caseiro | [Aprovado](https://github.com/domgaga79/o-pao-caseiro/actions/runs/50520490235) | [Aprovado](https://github.com/domgaga79/o-pao-caseiro/actions/runs/50520490232) |
+
+Os links privados exigem autorização. Aprovação do scanner não comprova ausência de credenciais antigas: ainda são necessárias revisão manual do histórico, rotação de credenciais reais, verificação de dados pessoais e direitos de publicação, além de testes funcionais das conexões externas. Nenhum deploy ou alteração de visibilidade foi realizado.
