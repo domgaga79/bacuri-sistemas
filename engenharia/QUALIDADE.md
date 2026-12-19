@@ -40,6 +40,8 @@ Foram consultados 46 repositórios públicos da conta domgaga79, excluindo três
 - ASC: [pipeline completo aprovado](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50426102839), incluindo testes e pacote cPanel.
 - SAC: os testes de convite e redefinição avançaram até o rodízio. [Correção da hidratação do corretor](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/5b96d3120e43e11e0b1449616240f2beb1e73d7b) preserva a chave primária e o escopo do tenant. O [run seguinte](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50426313890) avançou até o upload de anexos; [correção da variável de tenant na transação](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/e9df901672923b82fbcbe1e46fa9a564abd6448a) enviada, aguardando validação.
 
+- SAC: o [run após a correção de anexos](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50426438176) avançou até o teste de isolamento entre empresas, onde uma empresa recém-criada sem cursor de rodízio retornava HTTP 500. [Inicialização idempotente por tenant e teste de primeiro lead](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/678ee5ffb041efc185fad363bae469b5f721900a) adicionados, preservando a exigência de rejeitar referências cruzadas. Aprovação integral ainda pendente.
+
 ### Validação de sintaxe nos nove sistemas importados
 
 Foram adicionados workflows `php-lint.yml` com PHP 8.4, permissões de leitura e sem deploy ou acesso ao banco, além de badges nos respectivos READMEs.
