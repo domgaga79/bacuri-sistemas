@@ -37,13 +37,32 @@ Foram consultados 46 repositórios públicos da conta domgaga79, excluindo três
 ### Continuação das correções
 - ASC: [corrigida a expressão Blade dos filtros de situação](https://github.com/domgaga79/asc-gestao-imobiliaria/commit/f40bc2b6c3e8f72a1248345cbaadeb8cefe73681), uma causa identificada para o erro HTTP 500 na listagem.
 - SAC: [adaptado o teste ao fluxo de convite e redefinição de senha](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/ff81628fd8f54a45ce4196dc441cab110d8fcb62). Mailer isolado, token gerado apenas no banco de teste e redefinição exercitada via HTTP; envio real de e-mail não faz parte da verificação. As demais verificações de permissões e isolamento foram preservadas.
-- Ambos: aguardar a confirmação dos novos pipelines antes de considerar os sistemas homologados.
+- ASC: [pipeline completo aprovado](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50426102839), incluindo testes e pacote cPanel.
+- SAC: os testes de convite e redefinição avançaram até o rodízio. [Correção da hidratação do corretor](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/5b96d3120e43e11e0b1449616240f2beb1e73d7b) preserva a chave primária e o escopo do tenant. O [run seguinte](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50426313890) avançou até o upload de anexos; [correção da variável de tenant na transação](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/e9df901672923b82fbcbe1e46fa9a564abd6448a) enviada, aguardando validação.
+
+### Validação de sintaxe nos nove sistemas importados
+
+Foram adicionados workflows `php-lint.yml` com PHP 8.4, permissões de leitura e sem deploy ou acesso ao banco, além de badges nos respectivos READMEs.
+
+| Projeto | Acompanhar execução |
+|---|---|
+| academia-express | [PHP lint](https://github.com/domgaga79/academia-express/actions/workflows/php-lint.yml) |
+| salonaria | [PHP lint](https://github.com/domgaga79/salonaria/actions/workflows/php-lint.yml) |
+| lavajato-express | [PHP lint](https://github.com/domgaga79/lavajato-express/actions/workflows/php-lint.yml) |
+| distribuidora | [PHP lint](https://github.com/domgaga79/distribuidora/actions/workflows/php-lint.yml) |
+| veterinaria-express | [PHP lint](https://github.com/domgaga79/veterinaria-express/actions/workflows/php-lint.yml) |
+| celularia | [PHP lint](https://github.com/domgaga79/celularia/actions/workflows/php-lint.yml) |
+| dry-cleaning | [PHP lint](https://github.com/domgaga79/dry-cleaning/actions/workflows/php-lint.yml) |
+| turismo-express | [PHP lint](https://github.com/domgaga79/turismo-express/actions/workflows/php-lint.yml) |
+| coletaria | [PHP lint](https://github.com/domgaga79/coletaria/actions/workflows/php-lint.yml) |
+
+Com essa expansão, 17 dos 46 repositórios analisados possuem workflows (19 arquivos no total). As contagens iniciais acima são o retrato anterior às correções. Lint verifica sintaxe, não homologação funcional.
 
 ## Inventário de documentação e automação
 
 | Repositório | README | Workflows localizados |
 |---|---|---|
-| [academia-express](https://github.com/domgaga79/academia-express) | Sim | Não localizado |
+| [academia-express](https://github.com/domgaga79/academia-express) | Sim | [php-lint.yml](https://github.com/domgaga79/academia-express/blob/main/.github/workflows/php-lint.yml) |
 | [agenda-app](https://github.com/domgaga79/agenda-app) | Sim | Não localizado |
 | [agrosonar](https://github.com/domgaga79/agrosonar) | Sim | Não localizado |
 | [asc-gestao-imobiliaria](https://github.com/domgaga79/asc-gestao-imobiliaria) | Sim | [ci.yml](https://github.com/domgaga79/asc-gestao-imobiliaria/blob/main/.github/workflows/ci.yml) |
@@ -56,21 +75,21 @@ Foram consultados 46 repositórios públicos da conta domgaga79, excluindo três
 | [barra163](https://github.com/domgaga79/barra163) | Sim | Não localizado |
 | [bellas-dental](https://github.com/domgaga79/bellas-dental) | Sim | Não localizado |
 | [bolsogame](https://github.com/domgaga79/bolsogame) | Sim | Não localizado |
-| [celularia](https://github.com/domgaga79/celularia) | Sim | Não localizado |
+| [celularia](https://github.com/domgaga79/celularia) | Sim | [php-lint.yml](https://github.com/domgaga79/celularia/blob/main/.github/workflows/php-lint.yml) |
 | [chaves-fight](https://github.com/domgaga79/chaves-fight) | Sim | Não localizado |
 | [ChildCareTimeline](https://github.com/domgaga79/ChildCareTimeline) | Sim | [testes.yml](https://github.com/domgaga79/ChildCareTimeline/blob/main/.github/workflows/testes.yml) |
 | [clara-trancista](https://github.com/domgaga79/clara-trancista) | Sim | Não localizado |
-| [coletaria](https://github.com/domgaga79/coletaria) | Sim | Não localizado |
+| [coletaria](https://github.com/domgaga79/coletaria) | Sim | [php-lint.yml](https://github.com/domgaga79/coletaria/blob/main/.github/workflows/php-lint.yml) |
 | [comandaria](https://github.com/domgaga79/comandaria) | Sim | Não localizado |
 | [condominaria](https://github.com/domgaga79/condominaria) | Sim | Não localizado |
 | [devflow-n8n](https://github.com/domgaga79/devflow-n8n) | Sim | [cd.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/cd.yml), [ci.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/ci.yml), [security.yml](https://github.com/domgaga79/devflow-n8n/blob/main/.github/workflows/security.yml) |
-| [distribuidora](https://github.com/domgaga79/distribuidora) | Sim | Não localizado |
+| [distribuidora](https://github.com/domgaga79/distribuidora) | Sim | [php-lint.yml](https://github.com/domgaga79/distribuidora/blob/main/.github/workflows/php-lint.yml) |
 | [domgaga79](https://github.com/domgaga79/domgaga79) | Sim | [cobrinha.yml](https://github.com/domgaga79/domgaga79/blob/main/.github/workflows/cobrinha.yml) |
-| [dry-cleaning](https://github.com/domgaga79/dry-cleaning) | Sim | Não localizado |
+| [dry-cleaning](https://github.com/domgaga79/dry-cleaning) | Sim | [php-lint.yml](https://github.com/domgaga79/dry-cleaning/blob/main/.github/workflows/php-lint.yml) |
 | [escondidinho-amargosa](https://github.com/domgaga79/escondidinho-amargosa) | Sim | Não localizado |
 | [flowdesk](https://github.com/domgaga79/flowdesk) | Sim | [ci.yml](https://github.com/domgaga79/flowdesk/blob/main/.github/workflows/ci.yml) |
 | [infantil](https://github.com/domgaga79/infantil) | Sim | Não localizado |
-| [lavajato-express](https://github.com/domgaga79/lavajato-express) | Sim | Não localizado |
+| [lavajato-express](https://github.com/domgaga79/lavajato-express) | Sim | [php-lint.yml](https://github.com/domgaga79/lavajato-express/blob/main/.github/workflows/php-lint.yml) |
 | [mecanica](https://github.com/domgaga79/mecanica) | Sim | Não localizado |
 | [missflorida](https://github.com/domgaga79/missflorida) | Sim | Não localizado |
 | [nestJS-backend](https://github.com/domgaga79/nestJS-backend) | Sim | Não localizado |
@@ -84,10 +103,10 @@ Foram consultados 46 repositórios públicos da conta domgaga79, excluindo três
 | [rede-express](https://github.com/domgaga79/rede-express) | Sim | Não localizado |
 | [redeecia-legado](https://github.com/domgaga79/redeecia-legado) | Sim | Não localizado |
 | [sac-gestao-imobiliaria](https://github.com/domgaga79/sac-gestao-imobiliaria) | Sim | [ci.yml](https://github.com/domgaga79/sac-gestao-imobiliaria/blob/main/.github/workflows/ci.yml) |
-| [salonaria](https://github.com/domgaga79/salonaria) | Sim | Não localizado |
+| [salonaria](https://github.com/domgaga79/salonaria) | Sim | [php-lint.yml](https://github.com/domgaga79/salonaria/blob/main/.github/workflows/php-lint.yml) |
 | [seu-novo-endereco-no-pontal](https://github.com/domgaga79/seu-novo-endereco-no-pontal) | Sim | Não localizado |
-| [turismo-express](https://github.com/domgaga79/turismo-express) | Sim | Não localizado |
-| [veterinaria-express](https://github.com/domgaga79/veterinaria-express) | Sim | Não localizado |
+| [turismo-express](https://github.com/domgaga79/turismo-express) | Sim | [php-lint.yml](https://github.com/domgaga79/turismo-express/blob/main/.github/workflows/php-lint.yml) |
+| [veterinaria-express](https://github.com/domgaga79/veterinaria-express) | Sim | [php-lint.yml](https://github.com/domgaga79/veterinaria-express/blob/main/.github/workflows/php-lint.yml) |
 | [zagaia](https://github.com/domgaga79/zagaia) | Sim | Não localizado |
 
 ## Critérios para validar uma importação
