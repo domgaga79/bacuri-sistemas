@@ -32,6 +32,7 @@ Foram consultados 46 repositórios públicos da conta domgaga79, excluindo três
 - SAC: [diretórios de execução preservados](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/9141defcb66c319ad397d6bbe9fbd875abb710e4).
 - Novas execuções confirmaram sucesso na instalação de dependências, mas os testes HTTP falharam ao localizar um campo cujo HTML ganhou um atributo `id` antes de `name`: [ASC](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50425118648) e [SAC](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50425123677).
 - A busca do campo foi corrigida preservando a verificação da seleção e os demais asserts: [ASC](https://github.com/domgaga79/asc-gestao-imobiliaria/commit/e4f1d46d38e782145d277161ab41239ff280dad3) e [SAC](https://github.com/domgaga79/sac-gestao-imobiliaria/commit/f2bce08df69f2c16a4e448d2a32e049d10e5c410). A aprovação completa dos pipelines deve ser confirmada nas novas execuções.
+- Na execução seguinte do ASC, os testes avançaram pela verificação de distribuição de leads e encontraram HTTP 500 ao abrir a lista de captações (`/painel/prospects`): [run 50425274811](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50425274811). Essa regressão de aplicação ainda precisa de diagnóstico. O [novo run do SAC](https://github.com/domgaga79/sac-gestao-imobiliaria/actions/runs/50425277148) estava em andamento na última consulta.
 
 ## Inventário de documentação e automação
 
