@@ -145,11 +145,21 @@ Os nove workflows **MariaDB 10.11** foram aprovados na primeira execução: 129 
 
 **Total atualizado: 57 arquivos de workflow em 46 repositórios analisados.** A cobertura de presença de automação permanece em 100% desse conjunto; não corresponde a cobertura de testes de código.
 
+## Sexta expansão — piloto de autenticação HTTP (19/12/2026)
+
+- Academia Express: [teste funcional automatizado](https://github.com/domgaga79/academia-express/blob/main/tests/auth_smoke.py) em PHP 8.4 e MariaDB 10.11 descartável, com administrador ativo e inativo fictícios, senha aleatória e servidor HTTP restrito a loopback.
+- [Primeira execução](https://github.com/domgaga79/academia-express/actions/runs/50481499609) falhou por conflito de nomes no cliente Python; [correção do script](https://github.com/domgaga79/academia-express/commit/82853bf79a4da65d2788cdac85c88e4c16fbe937), seguida de [execução aprovada](https://github.com/domgaga79/academia-express/actions/runs/50481604053).
+- Verificados: redirecionamento sem autenticação, rejeição de POST sem CSRF com e sem sessão, senha incorreta, usuário inativo, login correto, renovação da sessão, dashboard e logout com acesso posterior negado.
+- Removido o e-mail pré-preenchido no formulário de login. Alteração restrita ao código versionado, sem modificar contas, senhas ou servidores reais.
+- Replicação para os outros oito sistemas, testes de autorização por perfil, módulos de negócio, HTTPS/Apache e implantação em produção continuam pendentes.
+
+**Total atualizado: 58 arquivos de workflow em 46 repositórios analisados.** O sucesso do piloto não implica homologação completa.
+
 ## Inventário de documentação e automação
 
 | Repositório | README | Workflows localizados |
 |---|---|---|
-| [academia-express](https://github.com/domgaga79/academia-express) | Sim | [php-lint.yml](https://github.com/domgaga79/academia-express/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/academia-express/blob/main/.github/workflows/schema-check.yml) |
+| [academia-express](https://github.com/domgaga79/academia-express) | Sim | [php-lint.yml](https://github.com/domgaga79/academia-express/blob/main/.github/workflows/php-lint.yml), [schema-check.yml](https://github.com/domgaga79/academia-express/blob/main/.github/workflows/schema-check.yml), [auth-check.yml](https://github.com/domgaga79/academia-express/blob/main/.github/workflows/auth-check.yml) |
 | [agenda-app](https://github.com/domgaga79/agenda-app) | Sim | [tests.yml](https://github.com/domgaga79/agenda-app/blob/main/.github/workflows/tests.yml) |
 | [agrosonar](https://github.com/domgaga79/agrosonar) | Sim | [ci.yml](https://github.com/domgaga79/agrosonar/blob/main/.github/workflows/ci.yml) |
 | [asc-gestao-imobiliaria](https://github.com/domgaga79/asc-gestao-imobiliaria) | Sim | [ci.yml](https://github.com/domgaga79/asc-gestao-imobiliaria/blob/main/.github/workflows/ci.yml) |
