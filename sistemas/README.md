@@ -71,6 +71,12 @@ Exemplos de interfaces com dados demonstrativos. As imagens remetem aos respecti
 
 [Inventário das 55 capturas dos nove sistemas](../engenharia/QUALIDADE.md#galerias-de-homologação-e-acesso-de-demonstração).
 
+| **ASC — etapas do Legaliza** | **SAC — etapas do Legaliza** |
+|---|---|
+| [![ASC — etapas do Legaliza](https://raw.githubusercontent.com/domgaga79/asc-gestao-imobiliaria/main/docs/screenshots/legaliza-etapas.jpg)](https://github.com/domgaga79/asc-gestao-imobiliaria#capturas-de-tela) | [![SAC — etapas do Legaliza](https://raw.githubusercontent.com/domgaga79/sac-gestao-imobiliaria/main/docs/screenshots/legaliza-etapas.jpg)](https://github.com/domgaga79/sac-gestao-imobiliaria#capturas-de-tela) |
+
+[Galerias ASC e SAC: 14 capturas de homologação](../engenharia/QUALIDADE.md#galerias-de-homologação-asc-e-sac--19122026).
+
 ## Manuais de instalação e validação de banco
 
 Importações parciais com guias de instalação em ambiente novo e isolado. A verificação MariaDB cria somente a estrutura de tabelas e confirma ausência de usuários iniciais; não testa os fluxos de negócio nem realiza deploy.
