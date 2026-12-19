@@ -36,3 +36,22 @@ Consulte os READMEs individuais para requisitos, limitações, testes e forma de
 ## Qualidade de software
 
 [Inventário de documentação, GitHub Actions e roteiro de validação](QUALIDADE.md) — diagnóstico de automações e critérios de homologação das importações.
+
+## Arquitetura e reprodução dos projetos principais
+
+Os guias descrevem componentes, fluxo de dados, ambiente de teste e limites do escopo publicado. A leitura do código e o CI não substituem uma instalação validada em ambiente de homologação.
+
+| Projeto | Guia técnico |
+|---|---|
+| AgroSonar | [Arquitetura do cliente Flutter e validação](https://github.com/domgaga79/agrosonar/blob/main/docs/ARQUITETURA.md) |
+| Condominaria Express | [Arquitetura e preparação da API/portal](https://github.com/domgaga79/condominaria/blob/main/docs/ARQUITETURA.md) |
+| Rede Express | [Arquitetura multitenant e operação](https://github.com/domgaga79/rede-express/blob/main/docs/ARQUITETURA.md) |
+| Bacuri Agenda | [Arquitetura e integridade de empresa](https://github.com/domgaga79/agenda-app/blob/main/docs/ARQUITETURA.md) |
+| ASC | [Arquitetura Laravel e Legaliza](https://github.com/domgaga79/asc-gestao-imobiliaria/blob/main/docs/ARQUITETURA.md) |
+| SAC | [Arquitetura e isolamento multitenant](https://github.com/domgaga79/sac-gestao-imobiliaria/blob/main/docs/ARQUITETURA.md) |
+| FlowDesk | [Arquitetura existente](https://github.com/domgaga79/flowdesk/blob/main/docs/ARCHITECTURE.md) |
+| Order Management .NET | [Arquitetura existente](https://github.com/domgaga79/order-management-dotnet-angular/blob/main/docs/ARCHITECTURE.md) |
+| Order Management API | [Arquitetura e instalação](https://github.com/domgaga79/order-management-api#architecture-overview) |
+| DevFlow | [Arquitetura e instalação](https://github.com/domgaga79/devflow-n8n#arquitetura) |
+
+**Pendências:** provisionamento reproduzível de banco/usuários de teste da Condominaria; verificação funcional do cliente AgroSonar contra API de homologação; testes de restauração e deploy separados. Os guias não contêm credenciais reais.
