@@ -56,6 +56,8 @@ Foram adicionados workflows `php-lint.yml` com PHP 8.4, permissões de leitura e
 | turismo-express | [PHP lint](https://github.com/domgaga79/turismo-express/actions/workflows/php-lint.yml) |
 | coletaria | [PHP lint](https://github.com/domgaga79/coletaria/actions/workflows/php-lint.yml) |
 
+Resultado observado: os nove workflows de lint passaram nas primeiras execuções após a publicação. Isso não equivale a um teste de instalação.
+
 Com essa expansão, 17 dos 46 repositórios analisados possuem workflows (19 arquivos no total). As contagens iniciais acima são o retrato anterior às correções. Lint verifica sintaxe, não homologação funcional.
 
 ## Inventário de documentação e automação
