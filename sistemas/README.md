@@ -30,3 +30,19 @@
 | ChildCareTimeline | [childcaretimeline.bacuridigital.com](https://childcaretimeline.bacuridigital.com) | [ChildCareTimeline](https://github.com/domgaga79/ChildCareTimeline) | Existente |
 
 > Situações de importação registradas em 18/12/2026. A disponibilidade dos domínios e a equivalência com a versão em produção não foram verificadas.
+
+## Galeria de sistemas
+
+Exemplos de interfaces com dados demonstrativos. As imagens remetem aos respectivos projetos e não indicam disponibilidade atual em produção.
+
+| Orçamentaria Express — painel de oficinas | SAC — catálogo imobiliário demonstrativo |
+|---|---|
+| [![Painel demonstrativo de orçamentos](https://raw.githubusercontent.com/domgaga79/mecanica/main/docs/screenshots/painel.png)](https://github.com/domgaga79/mecanica) | [![Catálogo de imóveis fictícios](https://raw.githubusercontent.com/domgaga79/sac-gestao-imobiliaria/main/docs/screenshots/catalogo-sac.png)](https://github.com/domgaga79/sac-gestao-imobiliaria) |
+
+| Rede Express — CRM e funil | Condominaria Express — painel administrativo |
+|---|---|
+| [![CRM demonstrativo do Rede Express](https://raw.githubusercontent.com/domgaga79/rede-express/main/docs/screenshots/crm-producao.webp)](https://github.com/domgaga79/rede-express) | [![Painel administrativo da Condominaria](https://raw.githubusercontent.com/domgaga79/condominaria/main/docs/screenshots/painel-administrativo.jpg)](https://github.com/domgaga79/condominaria) |
+
+| Comandaria Express — atendimento | Bacuri PDV Offline — frente de caixa |
+|---|---|
+| [![Atendimento da Comandaria](https://raw.githubusercontent.com/domgaga79/comandaria/main/docs/telas/atendimento-com-logo.png)](https://github.com/domgaga79/comandaria) | [![Frente de caixa do PDV Offline](https://raw.githubusercontent.com/domgaga79/pdv-offline/main/assets/img/frente-de-caixa.png)](https://github.com/domgaga79/pdv-offline) |
