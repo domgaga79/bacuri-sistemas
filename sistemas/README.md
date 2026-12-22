@@ -21,7 +21,7 @@
 | Dry Cleaning | [drycleaning.bacuridigital.com](https://drycleaning.bacuridigital.com) | [dry-cleaning](https://github.com/domgaga79/dry-cleaning) | Importado |
 | Turismo Express | [turismo.bacuridigital.com](https://turismo.bacuridigital.com) | [turismo-express](https://github.com/domgaga79/turismo-express) | Importado |
 | Coletaria | [coletaria.bacuridigital.com](https://coletaria.bacuridigital.com) | [coletaria](https://github.com/domgaga79/coletaria) | Importado |
-| PDV Offline | [pdv.bacuridigital.com](https://pdv.bacuridigital.com) | [pdv-offline](https://github.com/domgaga79/pdv-offline) | Página comercial importada; desktop pendente |
+| PDV Offline | [pdv.bacuridigital.com](https://pdv.bacuridigital.com) | [pdv-offline](https://github.com/domgaga79/pdv-offline) | Página comercial e galeria do PDV desktop |
 | Rango | [rango.bacuridigital.com](https://rango.bacuridigital.com) | [rango](https://github.com/domgaga79/rango) | Importado |
 | Saldanha | [saldanha.bacuridigital.com](https://saldanha.bacuridigital.com) | [saldanha](https://github.com/domgaga79/saldanha) | Importado parcialmente; privado temporariamente |
 | Barra 163 | [barra163.bacuridigital.com](https://barra163.bacuridigital.com) | [barra163](https://github.com/domgaga79/barra163) | Importado; dois arquivos em revisão |
@@ -63,9 +63,13 @@ Exemplos de interfaces com dados demonstrativos. As imagens remetem aos respecti
 |---|---|
 | [![Celularia — ordens de serviço](https://raw.githubusercontent.com/domgaga79/celularia/main/docs/screenshots/ordens_servico.jpg)](https://github.com/domgaga79/celularia#telas-do-sistema) | [![Turismo — reservas](https://raw.githubusercontent.com/domgaga79/turismo-express/main/docs/screenshots/reservas.jpg)](https://github.com/domgaga79/turismo-express#telas-do-sistema) |
 
-**Coletaria — coletas e pesagens**
+| Coletaria — coletas e pesagens | Solar Express — gestão de projetos |
+|---|---|
+| [![Coletas e pesagens](https://raw.githubusercontent.com/domgaga79/coletaria/main/docs/screenshots/coletas.jpg)](https://github.com/domgaga79/coletaria#telas-do-sistema) | [![Painel Solar Express com simulação comercial e projetos](https://raw.githubusercontent.com/domgaga79/solar-express/main/solar-dashboard.webp)](https://github.com/domgaga79/solar-express#interface) |
 
-[![Coletas e pesagens](https://raw.githubusercontent.com/domgaga79/coletaria/main/docs/screenshots/coletas.jpg)](https://github.com/domgaga79/coletaria#telas-do-sistema)
+| Depósito Express — estoque e vendas | Oficina & PDV Express — orçamento |
+|---|---|
+| [![Indicadores e posição do estoque no Depósito Express](https://raw.githubusercontent.com/domgaga79/deposito-express/main/dashboard.webp)](https://github.com/domgaga79/deposito-express) | [![Seleção de produtos e serviços para o orçamento da oficina](https://raw.githubusercontent.com/domgaga79/oficina-pdv-express/main/dashboard.webp)](https://github.com/domgaga79/oficina-pdv-express) |
 
 **Hostel Barra 163 — homologação histórica:** [galeria de painel, reservas, limpeza e financeiro](https://github.com/domgaga79/barra163#telas-do-sistema).
 
