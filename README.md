@@ -2,7 +2,6 @@
 
 [![Validação CI](https://github.com/domgaga79/bacuri-sistemas/actions/workflows/docs-check.yml/badge.svg)](https://github.com/domgaga79/bacuri-sistemas/actions/workflows/docs-check.yml)
 
-
 Índice central de repositórios e projetos associados ao domínio [bacuridigital.com](https://bacuridigital.com).
 
 O código de cada projeto é mantido em seu próprio repositório; este catálogo não substitui o histórico Git dos sistemas.
@@ -20,7 +19,7 @@ O código de cada projeto é mantido em seu próprio repositório; este catálog
 
 **Site institucional:** [bacuridigital.com](https://bacuridigital.com) · [Código-fonte](https://github.com/domgaga79/bacuridigital-site) (importação parcial).
 
-**Balanço em 19/12/2026:** 61 repositórios na conta principal: 55 projetos principais com conteúdo (49 públicos e 6 privados em revisão) e 6 arquivos históricos privados e arquivados. Os arquivos históricos não representam projetos adicionais.
+**Balanço de 22/12/2026** — A conta reúne 67 repositórios. Dos 61 ativos, 55 são públicos e 6 são privados. Outros 6 são cópias históricas privadas e arquivadas. Todos os repositórios públicos têm README na raiz.
 
 ## Engenharia e desenvolvimento de software
 
