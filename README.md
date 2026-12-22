@@ -6,6 +6,32 @@
 
 O código de cada projeto é mantido em seu próprio repositório; este catálogo não substitui o histórico Git dos sistemas.
 
+## Explore os projetos
+
+Para conhecer um sistema sem criar uma conta, escolha uma das três demonstrações abaixo. Use dados fictícios durante a visita.
+
+| Demonstração | Como entrar | O que explorar |
+|---|---|---|
+| [Comandaria Express](https://comandaria.bacuridigital.com/) | **Experimentar demonstração** | Acompanhe o caminho do pedido entre atendimento, cozinha e caixa. |
+| [Orçamentaria Express](https://mecanica.bacuridigital.com/) | **Experimentar demonstração** | Consulte a lista de orçamentos da oficina e os itens de uma proposta. |
+| [Condominaria Express](https://condominaria.bacuridigital.com/) | **Acessar demonstração** | Conheça o painel do Portal do Morador. |
+
+### Apresentações e interfaces públicas
+
+- [AgroSonar](https://agrosonar.bacuridigital.com/) apresenta a busca de ofertas agrícolas por localização. O [aplicativo web](https://agrosonar.site/) tem acesso por conta.
+- [Rede Express](https://rede.bacuridigital.com/) apresenta os módulos de vendas e instalação de redes de proteção. A demonstração pode ser solicitada na página.
+- [ASC](https://asc.bacuridigital.com/) reúne a vitrine de imóveis e os serviços de legalização.
+- [ChildCareTimeline](https://childcaretimeline.bacuridigital.com/) registra o tempo por ambiente no próprio navegador.
+- [Barbearia do Pinguim](https://barbeariadopinguim.bacuridigital.com/) exibe serviços e horários. Evite enviar agendamentos de teste.
+- [Chaves Fight](https://chaves.bacuridigital.com/) abre na seleção de personagens.
+
+### Sistemas com login
+
+| Sistema | Para visitantes | Para usuários cadastrados |
+|---|---|---|
+| Bacuri Agenda | [Ver telas e recursos](https://github.com/domgaga79/agenda-app#readme) | [Entrar na Agenda](https://agenda.bacuridigital.com/) |
+| SAC | [Ver telas e recursos](https://github.com/domgaga79/sac-gestao-imobiliaria#readme) | [Entrar no SAC](https://sac.bacuridigital.com/) |
+
 ## Categorias
 
 | Categoria | Domínios cadastrados | Catálogo |
@@ -42,7 +68,7 @@ O código de cada projeto é mantido em seu próprio repositório; este catálog
 - **Preparação:** cópia preliminar em revisão; o repositório pode estar vazio.
 - **A preparar / A revisar:** código ainda não importado ou vínculo a confirmar.
 
-Os links de domínio correspondem ao inventário de hospedagem; sua disponibilidade individual não foi verificada.
+Em 22/12/2026, foram conferidas as páginas de entrada dos 11 projetos da seção [Explore os projetos](#explore-os-projetos) e o acesso aos três painéis demonstrativos. Os demais domínios constam do inventário de hospedagem.
 
 ## Segurança
 
